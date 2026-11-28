@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-11-28T13:34:09Z",
+    "last_updated": "2026-11-28T21:19:07Z",
     "total_repos": 23,
     "absent_repos": 0,
-    "total_releases": 611,
-    "total_assets": 27131,
+    "total_releases": 612,
+    "total_assets": 27149,
     "active_assets": 10539,
-    "removed_assets": 16592,
-    "total_downloads": 1207258
+    "removed_assets": 16610,
+    "total_downloads": 1208093
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 138,
       "active_assets": 7149,
       "removed_assets": 8491,
-      "total_downloads": 20399,
+      "total_downloads": 20406,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-11-27T15:31:48Z"
     },
@@ -68,7 +68,7 @@
       "releases": 35,
       "active_assets": 192,
       "removed_assets": 147,
-      "total_downloads": 2025,
+      "total_downloads": 2035,
       "latest_release_tag": "v0.0.15-dev.41",
       "latest_release_published_at": "2026-11-12T13:26:11Z"
     },
@@ -88,19 +88,19 @@
       "releases": 10,
       "active_assets": 62,
       "removed_assets": 0,
-      "total_downloads": 3094,
+      "total_downloads": 3095,
       "latest_release_tag": "v0.0.31",
       "latest_release_published_at": "2026-02-09T23:08:18Z"
     },
     {
       "name": "keylightd",
       "status": "active",
-      "releases": 60,
+      "releases": 61,
       "active_assets": 580,
-      "removed_assets": 162,
-      "total_downloads": 3024,
-      "latest_release_tag": "v0.2.2",
-      "latest_release_published_at": "2026-11-28T02:52:05Z"
+      "removed_assets": 180,
+      "total_downloads": 3161,
+      "latest_release_tag": "v0.2.3-dev.2",
+      "latest_release_published_at": "2026-11-28T14:15:53Z"
     },
     {
       "name": "lobslaw",
@@ -188,7 +188,7 @@
       "releases": 83,
       "active_assets": 315,
       "removed_assets": 444,
-      "total_downloads": 2234,
+      "total_downloads": 2238,
       "latest_release_tag": "v0.0.41",
       "latest_release_published_at": "2026-11-27T14:06:08Z"
     },
@@ -218,7 +218,7 @@
       "releases": 74,
       "active_assets": 1501,
       "removed_assets": 6735,
-      "total_downloads": 1172329,
+      "total_downloads": 1173005,
       "latest_release_tag": "v0.6.1",
       "latest_release_published_at": "2026-11-17T21:29:04Z"
     },
