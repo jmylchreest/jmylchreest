@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-11-29T10:59:51Z",
+    "last_updated": "2026-11-29T19:32:45Z",
     "total_repos": 23,
     "absent_repos": 0,
-    "total_releases": 612,
-    "total_assets": 27149,
-    "active_assets": 10539,
-    "removed_assets": 16610,
-    "total_downloads": 1208964
+    "total_releases": 615,
+    "total_assets": 27189,
+    "active_assets": 10550,
+    "removed_assets": 16639,
+    "total_downloads": 1209201
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 138,
       "active_assets": 7149,
       "removed_assets": 8491,
-      "total_downloads": 20414,
+      "total_downloads": 20422,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-11-27T15:31:48Z"
     },
@@ -68,7 +68,7 @@
       "releases": 35,
       "active_assets": 192,
       "removed_assets": 147,
-      "total_downloads": 2066,
+      "total_downloads": 2084,
       "latest_release_tag": "v0.0.15-dev.41",
       "latest_release_published_at": "2026-11-12T13:26:11Z"
     },
@@ -88,19 +88,19 @@
       "releases": 10,
       "active_assets": 62,
       "removed_assets": 0,
-      "total_downloads": 3095,
+      "total_downloads": 3096,
       "latest_release_tag": "v0.0.31",
       "latest_release_published_at": "2026-02-09T23:08:18Z"
     },
     {
       "name": "keylightd",
       "status": "active",
-      "releases": 61,
+      "releases": 62,
       "active_assets": 580,
-      "removed_assets": 180,
-      "total_downloads": 3172,
-      "latest_release_tag": "v0.2.3-dev.2",
-      "latest_release_published_at": "2026-11-28T14:15:53Z"
+      "removed_assets": 198,
+      "total_downloads": 3326,
+      "latest_release_tag": "v0.2.3-dev.3",
+      "latest_release_published_at": "2026-11-29T14:19:29Z"
     },
     {
       "name": "lobslaw",
@@ -138,7 +138,7 @@
       "releases": 35,
       "active_assets": 174,
       "removed_assets": 271,
-      "total_downloads": 2774,
+      "total_downloads": 2777,
       "latest_release_tag": "v0.2.1",
       "latest_release_published_at": "2026-11-13T20:57:33Z"
     },
@@ -185,12 +185,12 @@
     {
       "name": "rosec",
       "status": "active",
-      "releases": 83,
-      "active_assets": 315,
-      "removed_assets": 444,
-      "total_downloads": 2248,
-      "latest_release_tag": "v0.0.41",
-      "latest_release_published_at": "2026-11-27T14:06:08Z"
+      "releases": 85,
+      "active_assets": 326,
+      "removed_assets": 455,
+      "total_downloads": 2300,
+      "latest_release_tag": "v0.1.0",
+      "latest_release_published_at": "2026-11-29T18:49:45Z"
     },
     {
       "name": "rurl",
@@ -218,7 +218,7 @@
       "releases": 74,
       "active_assets": 1501,
       "removed_assets": 6735,
-      "total_downloads": 1173812,
+      "total_downloads": 1173813,
       "latest_release_tag": "v0.6.1",
       "latest_release_published_at": "2026-11-17T21:29:04Z"
     },
