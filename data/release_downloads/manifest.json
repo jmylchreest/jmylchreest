@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-04T10:25:37Z",
+    "last_updated": "2026-12-04T19:26:05Z",
     "total_repos": 23,
     "absent_repos": 0,
-    "total_releases": 620,
-    "total_assets": 27391,
+    "total_releases": 623,
+    "total_assets": 27409,
     "active_assets": 10550,
-    "removed_assets": 16841,
-    "total_downloads": 1214171
+    "removed_assets": 16859,
+    "total_downloads": 1214227
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 139,
       "active_assets": 7149,
       "removed_assets": 8649,
-      "total_downloads": 20672,
+      "total_downloads": 20699,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-01T23:52:07Z"
     },
@@ -45,12 +45,12 @@
     {
       "name": "colophon",
       "status": "active",
-      "releases": 80,
+      "releases": 83,
       "active_assets": 246,
-      "removed_assets": 234,
-      "total_downloads": 352,
-      "latest_release_tag": "v0.0.37-dev.1",
-      "latest_release_published_at": "2026-11-11T10:34:09Z"
+      "removed_assets": 252,
+      "total_downloads": 371,
+      "latest_release_tag": "v0.0.37-dev.23",
+      "latest_release_published_at": "2026-12-04T19:07:57Z"
     },
     {
       "name": "go-decluttarr",
@@ -138,7 +138,7 @@
       "releases": 35,
       "active_assets": 174,
       "removed_assets": 271,
-      "total_downloads": 2785,
+      "total_downloads": 2791,
       "latest_release_tag": "v0.2.1",
       "latest_release_published_at": "2026-11-13T20:57:33Z"
     },
@@ -148,7 +148,7 @@
       "releases": 14,
       "active_assets": 78,
       "removed_assets": 6,
-      "total_downloads": 168,
+      "total_downloads": 169,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-03-10T19:28:40Z"
     },
@@ -188,7 +188,7 @@
       "releases": 89,
       "active_assets": 326,
       "removed_assets": 499,
-      "total_downloads": 2415,
+      "total_downloads": 2417,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-04T06:12:50Z"
     },
@@ -238,7 +238,7 @@
       "releases": 2,
       "active_assets": 14,
       "removed_assets": 0,
-      "total_downloads": 58,
+      "total_downloads": 59,
       "latest_release_tag": "v0.0.2",
       "latest_release_published_at": "2024-07-12T22:08:57Z"
     }
