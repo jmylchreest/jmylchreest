@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-04T19:26:05Z",
-    "total_repos": 23,
+    "last_updated": "2026-12-05T02:04:08Z",
+    "total_repos": 24,
     "absent_repos": 0,
-    "total_releases": 623,
-    "total_assets": 27409,
-    "active_assets": 10550,
-    "removed_assets": 16859,
-    "total_downloads": 1214227
+    "total_releases": 627,
+    "total_assets": 27429,
+    "active_assets": 10558,
+    "removed_assets": 16871,
+    "total_downloads": 1214934
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 139,
       "active_assets": 7149,
       "removed_assets": 8649,
-      "total_downloads": 20699,
+      "total_downloads": 20711,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-01T23:52:07Z"
     },
@@ -45,12 +45,12 @@
     {
       "name": "colophon",
       "status": "active",
-      "releases": 83,
-      "active_assets": 246,
-      "removed_assets": 252,
-      "total_downloads": 371,
-      "latest_release_tag": "v0.0.37-dev.23",
-      "latest_release_published_at": "2026-12-04T19:07:57Z"
+      "releases": 86,
+      "active_assets": 252,
+      "removed_assets": 264,
+      "total_downloads": 402,
+      "latest_release_tag": "v0.0.37",
+      "latest_release_published_at": "2026-12-04T22:40:12Z"
     },
     {
       "name": "go-decluttarr",
@@ -138,7 +138,7 @@
       "releases": 35,
       "active_assets": 174,
       "removed_assets": 271,
-      "total_downloads": 2791,
+      "total_downloads": 2794,
       "latest_release_tag": "v0.2.1",
       "latest_release_published_at": "2026-11-13T20:57:33Z"
     },
@@ -188,7 +188,7 @@
       "releases": 89,
       "active_assets": 326,
       "removed_assets": 499,
-      "total_downloads": 2417,
+      "total_downloads": 2420,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-04T06:12:50Z"
     },
@@ -218,7 +218,7 @@
       "releases": 74,
       "active_assets": 1501,
       "removed_assets": 6735,
-      "total_downloads": 1178273,
+      "total_downloads": 1178929,
       "latest_release_tag": "v0.6.1",
       "latest_release_published_at": "2026-11-17T21:29:04Z"
     },
@@ -241,6 +241,16 @@
       "total_downloads": 59,
       "latest_release_tag": "v0.0.2",
       "latest_release_published_at": "2024-07-12T22:08:57Z"
+    },
+    {
+      "name": "wayloupe",
+      "status": "active",
+      "releases": 1,
+      "active_assets": 2,
+      "removed_assets": 0,
+      "total_downloads": 2,
+      "latest_release_tag": "v0.1.0",
+      "latest_release_published_at": "2026-12-04T20:58:25Z"
     }
   ]
 }
