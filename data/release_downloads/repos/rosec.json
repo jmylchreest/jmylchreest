@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "rosec",
     "schema_version": 3,
-    "last_updated": "2026-12-06T01:13:33Z",
+    "last_updated": "2026-12-06T09:27:37Z",
     "repo_status": "active",
-    "releases": 90,
+    "releases": 91,
     "removed_releases": 53,
-    "active_assets": 326,
+    "active_assets": 338,
     "removed_assets": 510,
-    "total_downloads": 2443
+    "total_downloads": 2490
   },
   "releases": [
     {
@@ -9130,7 +9130,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-11-13T02:04:34Z",
           "updated_at": "2026-11-13T02:04:36Z",
-          "download_count": 1,
+          "download_count": 2,
           "first_seen": "2026-11-13T07:14:48Z",
           "status": "active"
         },
@@ -10847,6 +10847,150 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 470871573,
+      "tag_name": "v0.2.0",
+      "name": "rosec v0.2.0",
+      "published_at": "2026-12-06T03:36:51Z",
+      "created_at": "2026-12-06T01:03:50Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 839336935,
+          "name": "rosec-provider-keepassxc-file-0.2.0.wasm.tar.gz",
+          "size": 615841,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:25Z",
+          "download_count": 5,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336936,
+          "name": "rosec-provider-gnome-keyring-0.2.0.wasm.tar.gz",
+          "size": 164559,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:25Z",
+          "download_count": 5,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336937,
+          "name": "rosec-0.2.0-x86_64-unknown-linux-musl.tar.gz",
+          "size": 44649195,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:42Z",
+          "download_count": 2,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336939,
+          "name": "rosec-provider-protonpass-0.2.0.wasm.tar.gz",
+          "size": 422601,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:25Z",
+          "download_count": 5,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336940,
+          "name": "checksums.txt",
+          "size": 1193,
+          "content_type": "text/plain",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:25Z",
+          "download_count": 2,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336946,
+          "name": "rosec-provider-bitwarden-sm-0.2.0.wasm.tar.gz",
+          "size": 192885,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:25Z",
+          "download_count": 5,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336947,
+          "name": "rosec-0.2.0-source.tar.gz",
+          "size": 116431925,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:50Z",
+          "download_count": 2,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336949,
+          "name": "rosec-provider-bitwarden-pm-0.2.0.wasm.tar.gz",
+          "size": 406324,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:26Z",
+          "download_count": 6,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336950,
+          "name": "rosec-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 41710594,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:41Z",
+          "download_count": 4,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336952,
+          "name": "rosec-0.2.0-aarch64-unknown-linux-musl.tar.gz",
+          "size": 42060063,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:41Z",
+          "download_count": 3,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336953,
+          "name": "rosec-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 42563308,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:41Z",
+          "download_count": 6,
+          "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        },
+        {
+          "id": 839336954,
+          "name": "rosec-cli-0.2.0.sbom.cdx.json",
+          "size": 518156,
+          "content_type": "application/json",
+          "created_at": "2026-12-06T03:36:25Z",
+          "updated_at": "2026-12-06T03:36:26Z",
+          "download_count": 1,
+          "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         }
       ]
