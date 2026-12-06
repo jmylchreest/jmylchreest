@@ -24,7 +24,7 @@ on:
 jobs:
   update-readme:
     if: ${{ !inputs.source_sha || inputs.source_sha == github.workflow_sha }}
-    runs-on: ${{ inputs.backend == 'hosted' && 'ubuntu-latest' || 'profile-linux' }}
+    runs-on: ${{ inputs.backend == 'hosted' && 'ubuntu-latest' || 'lab-ubuntu-24.04' }}
     permissions:
       contents: write
 
