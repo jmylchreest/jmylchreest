@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "histui",
     "schema_version": 3,
-    "last_updated": "2026-12-03T19:59:03Z",
+    "last_updated": "2026-12-06T18:14:16Z",
     "repo_status": "active",
-    "releases": 35,
-    "removed_releases": 15,
+    "releases": 36,
+    "removed_releases": 16,
     "active_assets": 192,
-    "removed_assets": 147,
-    "total_downloads": 2143
+    "removed_assets": 159,
+    "total_downloads": 2162
   },
   "releases": [
     {
@@ -29,7 +29,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2025-12-29T00:13:32Z",
           "updated_at": "2025-12-29T00:13:34Z",
-          "download_count": 4,
+          "download_count": 7,
           "first_seen": "2026-05-04T15:33:49Z",
           "status": "active"
         },
@@ -40,7 +40,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2025-12-29T00:13:32Z",
           "updated_at": "2025-12-29T00:13:32Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-05-04T15:33:49Z",
           "status": "active"
         },
@@ -51,7 +51,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2025-12-29T00:13:32Z",
           "updated_at": "2025-12-29T00:13:34Z",
-          "download_count": 4,
+          "download_count": 5,
           "first_seen": "2026-05-04T15:33:49Z",
           "status": "active"
         },
@@ -84,7 +84,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2025-12-29T00:13:32Z",
           "updated_at": "2025-12-29T00:13:35Z",
-          "download_count": 7,
+          "download_count": 9,
           "first_seen": "2026-05-04T15:33:49Z",
           "status": "active"
         },
@@ -95,7 +95,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2025-12-29T00:13:34Z",
           "updated_at": "2025-12-29T00:13:35Z",
-          "download_count": 5,
+          "download_count": 8,
           "first_seen": "2026-05-04T15:33:49Z",
           "status": "active"
         },
@@ -3005,7 +3005,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-07-11T14:30:59Z",
           "updated_at": "2026-07-11T14:30:59Z",
-          "download_count": 7,
+          "download_count": 8,
           "first_seen": "2026-07-11T14:50:08Z",
           "status": "active"
         },
@@ -3071,7 +3071,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-07-11T14:30:59Z",
           "updated_at": "2026-07-11T14:31:00Z",
-          "download_count": 18,
+          "download_count": 20,
           "first_seen": "2026-07-11T14:50:08Z",
           "status": "active"
         },
@@ -3082,7 +3082,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-07-11T14:30:59Z",
           "updated_at": "2026-07-11T14:31:00Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-07-11T14:50:08Z",
           "status": "active"
         },
@@ -3093,7 +3093,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-07-11T14:31:00Z",
           "updated_at": "2026-07-11T14:31:01Z",
-          "download_count": 131,
+          "download_count": 132,
           "first_seen": "2026-07-11T14:50:08Z",
           "status": "active"
         },
@@ -3104,7 +3104,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-07-11T14:31:00Z",
           "updated_at": "2026-07-11T14:31:02Z",
-          "download_count": 35,
+          "download_count": 38,
           "first_seen": "2026-07-11T14:50:08Z",
           "status": "active"
         },
@@ -3611,7 +3611,8 @@
       "created_at": "2026-11-04T12:35:35Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-06T18:14:16Z",
       "assets": [
         {
           "id": 709462398,
@@ -3622,7 +3623,8 @@
           "updated_at": "2026-11-04T12:40:06Z",
           "download_count": 4,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462399,
@@ -3633,7 +3635,8 @@
           "updated_at": "2026-11-04T12:40:06Z",
           "download_count": 4,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462407,
@@ -3644,7 +3647,8 @@
           "updated_at": "2026-11-04T12:40:06Z",
           "download_count": 1,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462409,
@@ -3655,7 +3659,8 @@
           "updated_at": "2026-11-04T12:40:07Z",
           "download_count": 6,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462410,
@@ -3666,7 +3671,8 @@
           "updated_at": "2026-11-04T12:40:07Z",
           "download_count": 5,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462440,
@@ -3677,7 +3683,8 @@
           "updated_at": "2026-11-04T12:40:06Z",
           "download_count": 7,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462441,
@@ -3688,7 +3695,8 @@
           "updated_at": "2026-11-04T12:40:07Z",
           "download_count": 1,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462462,
@@ -3699,7 +3707,8 @@
           "updated_at": "2026-11-04T12:40:08Z",
           "download_count": 1,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462464,
@@ -3710,7 +3719,8 @@
           "updated_at": "2026-11-04T12:40:08Z",
           "download_count": 6,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462484,
@@ -3721,7 +3731,8 @@
           "updated_at": "2026-11-04T12:40:07Z",
           "download_count": 4,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462488,
@@ -3732,7 +3743,8 @@
           "updated_at": "2026-11-04T12:40:08Z",
           "download_count": 5,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 709462507,
@@ -3743,7 +3755,8 @@
           "updated_at": "2026-11-04T12:40:08Z",
           "download_count": 5,
           "first_seen": "2026-11-04T18:26:15Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         }
       ]
     },
@@ -4173,7 +4186,7 @@
           "content_type": "text/x-dbus-service; charset=utf-8",
           "created_at": "2026-11-04T17:55:25Z",
           "updated_at": "2026-11-04T17:55:25Z",
-          "download_count": 3,
+          "download_count": 4,
           "first_seen": "2026-11-04T18:26:15Z",
           "status": "active"
         }
@@ -4319,6 +4332,150 @@
           "updated_at": "2026-11-12T13:26:09Z",
           "download_count": 5,
           "first_seen": "2026-11-12T18:35:26Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 471237064,
+      "tag_name": "v0.0.15-dev.42",
+      "name": "Snapshot 0.0.15-dev.42+394f2f7",
+      "published_at": "2026-12-06T14:05:34Z",
+      "created_at": "2026-12-06T10:47:39Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 841169039,
+          "name": "_histui",
+          "size": 7748,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:31Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169040,
+          "name": "histui.bash",
+          "size": 16153,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:31Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169042,
+          "name": "histui-linux-arm64",
+          "size": 19726599,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169044,
+          "name": "checksums.txt",
+          "size": 972,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:31Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169051,
+          "name": "histui-linux-amd64",
+          "size": 20685063,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169071,
+          "name": "histui_0.0.15-dev.42+394f2f7_linux_amd64.tar.gz",
+          "size": 18548483,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169083,
+          "name": "histui.fish",
+          "size": 9693,
+          "content_type": "application/x-fishscript",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169099,
+          "name": "histui_0.0.15-dev.42+394f2f7_linux_arm64.tar.gz",
+          "size": 17330625,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-06T14:05:31Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169131,
+          "name": "histuid-linux-amd64",
+          "size": 25891079,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:32Z",
+          "updated_at": "2026-12-06T14:05:33Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169145,
+          "name": "histuid-linux-arm64",
+          "size": 24969479,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T14:05:32Z",
+          "updated_at": "2026-12-06T14:05:33Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169149,
+          "name": "histuid-monitor.service",
+          "size": 387,
+          "content_type": "text/x-dbus-service; charset=utf-8",
+          "created_at": "2026-12-06T14:05:32Z",
+          "updated_at": "2026-12-06T14:05:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841169161,
+          "name": "histuid.service",
+          "size": 289,
+          "content_type": "text/x-dbus-service; charset=utf-8",
+          "created_at": "2026-12-06T14:05:32Z",
+          "updated_at": "2026-12-06T14:05:33Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
           "status": "active"
         }
       ]

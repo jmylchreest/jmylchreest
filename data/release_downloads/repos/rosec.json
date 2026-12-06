@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "rosec",
     "schema_version": 3,
-    "last_updated": "2026-12-06T10:50:10Z",
+    "last_updated": "2026-12-06T18:14:16Z",
     "repo_status": "active",
-    "releases": 91,
-    "removed_releases": 53,
-    "active_assets": 338,
-    "removed_assets": 510,
-    "total_downloads": 2492
+    "releases": 92,
+    "removed_releases": 54,
+    "active_assets": 339,
+    "removed_assets": 521,
+    "total_downloads": 2501
   },
   "releases": [
     {
@@ -10726,7 +10726,8 @@
       "created_at": "2026-12-05T16:31:37Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-06T18:14:16Z",
       "assets": [
         {
           "id": 837388316,
@@ -10737,7 +10738,8 @@
           "updated_at": "2026-12-05T16:32:33Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388318,
@@ -10748,7 +10750,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388319,
@@ -10759,7 +10762,8 @@
           "updated_at": "2026-12-05T16:32:36Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388320,
@@ -10770,7 +10774,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388321,
@@ -10781,7 +10786,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388322,
@@ -10792,7 +10798,8 @@
           "updated_at": "2026-12-05T16:32:33Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388323,
@@ -10803,7 +10810,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388327,
@@ -10814,7 +10822,8 @@
           "updated_at": "2026-12-05T16:32:34Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388328,
@@ -10825,7 +10834,8 @@
           "updated_at": "2026-12-05T16:32:32Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388329,
@@ -10836,7 +10846,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         },
         {
           "id": 837388331,
@@ -10847,7 +10858,8 @@
           "updated_at": "2026-12-05T16:32:17Z",
           "download_count": 1,
           "first_seen": "2026-12-05T19:29:06Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T18:14:16Z"
         }
       ]
     },
@@ -10879,7 +10891,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:25Z",
-          "download_count": 5,
+          "download_count": 6,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10890,7 +10902,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:42Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10923,7 +10935,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:25Z",
-          "download_count": 5,
+          "download_count": 6,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10934,7 +10946,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:50Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10945,7 +10957,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:26Z",
-          "download_count": 7,
+          "download_count": 8,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10956,7 +10968,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:41Z",
-          "download_count": 4,
+          "download_count": 5,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10967,7 +10979,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:41Z",
-          "download_count": 3,
+          "download_count": 4,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10978,7 +10990,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-06T03:36:25Z",
           "updated_at": "2026-12-06T03:36:41Z",
-          "download_count": 7,
+          "download_count": 9,
           "first_seen": "2026-12-06T09:27:37Z",
           "status": "active"
         },
@@ -10991,6 +11003,150 @@
           "updated_at": "2026-12-06T03:36:26Z",
           "download_count": 1,
           "first_seen": "2026-12-06T09:27:37Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 471247634,
+      "tag_name": "snapshot",
+      "name": "Development Snapshot",
+      "published_at": "2026-12-06T14:20:13Z",
+      "created_at": "2026-12-06T12:03:31Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 841216965,
+          "name": "rosec-0.2.1-dev.2+a02f386-aarch64-unknown-linux-musl.tar.gz",
+          "size": 42060094,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216967,
+          "name": "rosec-provider-bitwarden-pm-0.2.1-dev.2+a02f386.wasm.tar.gz",
+          "size": 406379,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:15Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216971,
+          "name": "rosec-provider-bitwarden-sm-0.2.1-dev.2+a02f386.wasm.tar.gz",
+          "size": 192926,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:15Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216973,
+          "name": "rosec-0.2.1-dev.2+a02f386-x86_64-unknown-linux-musl.tar.gz",
+          "size": 44653256,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:30Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216975,
+          "name": "rosec-0.2.1-dev.2+a02f386-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 42558887,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:31Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216976,
+          "name": "rosec-provider-gnome-keyring-0.2.1-dev.2+a02f386.wasm.tar.gz",
+          "size": 164601,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:15Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216977,
+          "name": "rosec-provider-keepassxc-file-0.2.1-dev.2+a02f386.wasm.tar.gz",
+          "size": 615897,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:16Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216978,
+          "name": "checksums.txt",
+          "size": 1347,
+          "content_type": "text/plain",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:15Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216979,
+          "name": "rosec-0.2.1-dev.2+a02f386-source.tar.gz",
+          "size": 116643195,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:39Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216980,
+          "name": "rosec-cli-0.2.1-dev.2+a02f386.sbom.cdx.json",
+          "size": 518156,
+          "content_type": "application/json",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:16Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216982,
+          "name": "rosec-0.2.1-dev.2+a02f386-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 41710179,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:32Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
+          "status": "active"
+        },
+        {
+          "id": 841216992,
+          "name": "rosec-provider-protonpass-0.2.1-dev.2+a02f386.wasm.tar.gz",
+          "size": 422536,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-06T14:20:15Z",
+          "updated_at": "2026-12-06T14:20:16Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T18:14:16Z",
           "status": "active"
         }
       ]

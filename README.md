@@ -3,22 +3,22 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 47 / 3.1k](https://github.com/jmylchreest/aide/releases) · [issues: 0](https://github.com/jmylchreest/aide/issues) · [PRs: 2](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 47 / 3.2k](https://github.com/jmylchreest/aide/releases) · [issues: 1](https://github.com/jmylchreest/aide/issues) · [PRs: 2](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
-- **[rosec](https://github.com/jmylchreest/rosec)** (★52, Rust)<br>
-  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 45 / 2.4k](https://github.com/jmylchreest/rosec/releases) · [issues: 7](https://github.com/jmylchreest/rosec/issues) · [PRs: 5](https://github.com/jmylchreest/rosec/pulls)</sub>
+- **[rosec](https://github.com/jmylchreest/rosec)** (★53, Rust)<br>
+  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 54 / 2.4k](https://github.com/jmylchreest/rosec/releases) · [issues: 8](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
 - **[awob](https://github.com/jmylchreest/awob)** (★5, Rust)<br>
-  <sub>[release: `v0.1.9`](https://github.com/jmylchreest/awob/releases/latest) · [downloads: 71 / 327](https://github.com/jmylchreest/awob/releases) · [issues: 0](https://github.com/jmylchreest/awob/issues) · [PRs: 4](https://github.com/jmylchreest/awob/pulls)</sub>
+  <sub>[release: `v0.1.9`](https://github.com/jmylchreest/awob/releases/latest) · [downloads: 72 / 328](https://github.com/jmylchreest/awob/releases) · [issues: 0](https://github.com/jmylchreest/awob/issues) · [PRs: 4](https://github.com/jmylchreest/awob/pulls)</sub>
 
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.38`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 117 / 513](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.38`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 121 / 517](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -31,7 +31,7 @@
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
 - **[histui](https://github.com/jmylchreest/histui)** (★24, Go)<br>
-  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 793 / 2.1k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 5](https://github.com/jmylchreest/histui/pulls)</sub>
+  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 800 / 2.1k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 7](https://github.com/jmylchreest/histui/pulls)</sub>
 
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
@@ -41,7 +41,7 @@
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
 - **[tvarr](https://github.com/jmylchreest/tvarr)** (★19, Go)<br>
-  <sub>[release: `v0.0.29`](https://github.com/jmylchreest/tvarr/releases/latest) · [downloads: 7 / 106](https://github.com/jmylchreest/tvarr/releases) · [issues: 0](https://github.com/jmylchreest/tvarr/issues) · [PRs: 3](https://github.com/jmylchreest/tvarr/pulls)</sub>
+  <sub>[release: `v0.0.29`](https://github.com/jmylchreest/tvarr/releases/latest) · [downloads: 9 / 110](https://github.com/jmylchreest/tvarr/releases) · [issues: 0](https://github.com/jmylchreest/tvarr/issues) · [PRs: 3](https://github.com/jmylchreest/tvarr/pulls)</sub>
 
   An IPTV relay with smart profile detection and dynamic repackaging/transcode. Similar to streammaster or threadfin.
 
@@ -61,7 +61,7 @@
   Kagi Search MCP (and Zed extension)
 
 - **[clipferry](https://github.com/jmylchreest/clipferry)** (★5, Rust)<br>
-  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/clipferry/releases/latest) · [downloads: 0 / 19](https://github.com/jmylchreest/clipferry/releases) · [issues: 1](https://github.com/jmylchreest/clipferry/issues) · [PRs: 7](https://github.com/jmylchreest/clipferry/pulls)</sub>
+  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/clipferry/releases/latest) · [downloads: 0 / 22](https://github.com/jmylchreest/clipferry/releases) · [issues: 1](https://github.com/jmylchreest/clipferry/issues) · [PRs: 7](https://github.com/jmylchreest/clipferry/pulls)</sub>
 
   Lazy X11 ⇄ Wayland clipboard bridge for xwayland-satellite setups (niri and friends)
 
@@ -73,25 +73,25 @@
 
 ### Recently Active
 
-- **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
-  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 4](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
-
-  Record WoW encounters with OBS. Review deaths, boss markers and clips on Windows and Linux.
-
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 144 / 144](https://github.com/jmylchreest/lobslaw/releases) · [issues: 18](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 4](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 144 / 144](https://github.com/jmylchreest/lobslaw/releases) · [issues: 18](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 2](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
-
-- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.1`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 11 / 16](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
-
-  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
 - **[aide-blueprints](https://github.com/jmylchreest/aide-blueprints)**<br>
   <sub>[issues: 0](https://github.com/jmylchreest/aide-blueprints/issues) · [PRs: 0](https://github.com/jmylchreest/aide-blueprints/pulls)</sub>
 
   Personal aide blueprints for clear, natural technical writing
+
+- **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
+  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 0](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
+
+  Record WoW encounters with OBS. Review deaths, boss markers and clips on Windows and Linux.
+
+- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
+  <sub>[release: `v0.1.1`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 12 / 17](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+
+  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
 
 ---
