@@ -3,12 +3,12 @@
     "owner": "jmylchreest",
     "repo": "clipferry",
     "schema_version": 3,
-    "last_updated": "2026-12-03T19:59:03Z",
+    "last_updated": "2026-12-06T10:50:10Z",
     "repo_status": "active",
-    "releases": 19,
-    "removed_releases": 15,
+    "releases": 20,
+    "removed_releases": 16,
     "active_assets": 2,
-    "removed_assets": 30,
+    "removed_assets": 32,
     "total_downloads": 30
   },
   "releases": [
@@ -608,7 +608,8 @@
       "created_at": "2026-11-11T23:33:40Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-06T10:50:10Z",
       "assets": [
         {
           "id": 737294362,
@@ -619,7 +620,8 @@
           "updated_at": "2026-11-11T23:34:40Z",
           "download_count": 2,
           "first_seen": "2026-11-12T01:59:58Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-06T10:50:10Z"
         },
         {
           "id": 737294363,
@@ -630,6 +632,41 @@
           "updated_at": "2026-11-11T23:34:40Z",
           "download_count": 4,
           "first_seen": "2026-11-12T01:59:58Z",
+          "status": "removed",
+          "removed_at": "2026-12-06T10:50:10Z"
+        }
+      ]
+    },
+    {
+      "id": 471103623,
+      "tag_name": "snapshot",
+      "name": "snapshot 0.0.3-dev.35+g8db1ea81",
+      "published_at": "2026-12-06T10:48:50Z",
+      "created_at": "2026-12-06T10:47:42Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 840531640,
+          "name": "clipferry-0.0.3-dev.35+g8db1ea81-x86_64-linux.tar.gz.sha256",
+          "size": 119,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-06T10:48:48Z",
+          "updated_at": "2026-12-06T10:48:48Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T10:50:10Z",
+          "status": "active"
+        },
+        {
+          "id": 840531650,
+          "name": "clipferry-0.0.3-dev.35+g8db1ea81-x86_64-linux.tar.gz",
+          "size": 471449,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-06T10:48:48Z",
+          "updated_at": "2026-12-06T10:48:49Z",
+          "download_count": 0,
+          "first_seen": "2026-12-06T10:50:10Z",
           "status": "active"
         }
       ]
