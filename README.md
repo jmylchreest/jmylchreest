@@ -3,12 +3,12 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 47 / 3.2k](https://github.com/jmylchreest/aide/releases) · [issues: 1](https://github.com/jmylchreest/aide/issues) · [PRs: 3](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 48 / 3.2k](https://github.com/jmylchreest/aide/releases) · [issues: 1](https://github.com/jmylchreest/aide/issues) · [PRs: 4](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★53, Rust)<br>
-  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 61 / 2.4k](https://github.com/jmylchreest/rosec/releases) · [issues: 8](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 68 / 2.4k](https://github.com/jmylchreest/rosec/releases) · [issues: 8](https://github.com/jmylchreest/rosec/issues) · [PRs: 5](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -18,7 +18,7 @@
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.38`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 121 / 522](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.38`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 123 / 524](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -26,12 +26,12 @@
 ### Notable Projects
 
 - **[refind-btrfs-snapshots](https://github.com/jmylchreest/refind-btrfs-snapshots)** (★27, Go)<br>
-  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 308 / 2.8k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
+  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 311 / 2.8k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
 
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
 - **[histui](https://github.com/jmylchreest/histui)** (★24, Go)<br>
-  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 805 / 2.1k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 7](https://github.com/jmylchreest/histui/pulls)</sub>
+  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 808 / 2.2k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 7](https://github.com/jmylchreest/histui/pulls)</sub>
 
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
@@ -51,7 +51,7 @@
   XEmbed → StatusNotifierItem tray bridge for Wayland: shows legacy X11 & Wine/Proton system-tray icons (Battle.net, etc.) in waybar and other SNI hosts on niri, Hyprland and sway.
 
 - **[keylightd](https://github.com/jmylchreest/keylightd)** (★14, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 54 / 2.3k](https://github.com/jmylchreest/keylightd/releases) · [issues: 1](https://github.com/jmylchreest/keylightd/issues) · [PRs: 3](https://github.com/jmylchreest/keylightd/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 55 / 2.3k](https://github.com/jmylchreest/keylightd/releases) · [issues: 1](https://github.com/jmylchreest/keylightd/issues) · [PRs: 3](https://github.com/jmylchreest/keylightd/pulls)</sub>
 
   A go based daemon to group and manage key lights, provides a client library, a RESTful API, a CLI and a gnome-extension.
 
@@ -74,22 +74,22 @@
 ### Recently Active
 
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 144 / 144](https://github.com/jmylchreest/lobslaw/releases) · [issues: 23](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 2](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 144 / 144](https://github.com/jmylchreest/lobslaw/releases) · [issues: 22](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 4](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
+
+- **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
+  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 4](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
+
+  Record WoW encounters with OBS. Review deaths, boss markers and clips on Windows and Linux.
 
 - **[aide-blueprints](https://github.com/jmylchreest/aide-blueprints)**<br>
   <sub>[issues: 0](https://github.com/jmylchreest/aide-blueprints/issues) · [PRs: 0](https://github.com/jmylchreest/aide-blueprints/pulls)</sub>
 
   Personal aide blueprints for clear, natural technical writing
 
-- **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
-  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 0](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
-
-  Record WoW encounters with OBS. Review deaths, boss markers and clips on Windows and Linux.
-
 - **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.1`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 12 / 17](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+  <sub>[release: `v0.1.1`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 13 / 18](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
 
   Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
