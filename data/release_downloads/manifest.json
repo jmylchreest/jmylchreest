@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-08T11:16:19Z",
+    "last_updated": "2026-12-08T22:38:13Z",
     "total_repos": 24,
     "absent_repos": 0,
-    "total_releases": 636,
-    "total_assets": 27650,
+    "total_releases": 637,
+    "total_assets": 27773,
     "active_assets": 10579,
-    "removed_assets": 17071,
-    "total_downloads": 1222423
+    "removed_assets": 17194,
+    "total_downloads": 1223696
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 140,
       "active_assets": 7149,
       "removed_assets": 8807,
-      "total_downloads": 21466,
+      "total_downloads": 21500,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-06T13:22:46Z"
     },
@@ -68,7 +68,7 @@
       "releases": 36,
       "active_assets": 192,
       "removed_assets": 159,
-      "total_downloads": 2211,
+      "total_downloads": 2213,
       "latest_release_tag": "v0.0.15-dev.42",
       "latest_release_published_at": "2026-12-06T14:05:34Z"
     },
@@ -88,7 +88,7 @@
       "releases": 10,
       "active_assets": 62,
       "removed_assets": 0,
-      "total_downloads": 3122,
+      "total_downloads": 3125,
       "latest_release_tag": "v0.0.31",
       "latest_release_published_at": "2026-02-09T23:08:18Z"
     },
@@ -98,7 +98,7 @@
       "releases": 62,
       "active_assets": 580,
       "removed_assets": 198,
-      "total_downloads": 3378,
+      "total_downloads": 3382,
       "latest_release_tag": "v0.2.3-dev.3",
       "latest_release_published_at": "2026-11-29T14:19:29Z"
     },
@@ -108,7 +108,7 @@
       "releases": 1,
       "active_assets": 8,
       "removed_assets": 0,
-      "total_downloads": 151,
+      "total_downloads": 158,
       "latest_release_tag": "models-all-MiniLM-L6-v2",
       "latest_release_published_at": "2026-08-20T12:54:00Z"
     },
@@ -138,7 +138,7 @@
       "releases": 35,
       "active_assets": 174,
       "removed_assets": 271,
-      "total_downloads": 2826,
+      "total_downloads": 2829,
       "latest_release_tag": "v0.2.1",
       "latest_release_published_at": "2026-11-13T20:57:33Z"
     },
@@ -188,7 +188,7 @@
       "releases": 92,
       "active_assets": 339,
       "removed_assets": 521,
-      "total_downloads": 2539,
+      "total_downloads": 2548,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-06T14:20:13Z"
     },
@@ -215,12 +215,12 @@
     {
       "name": "tinct",
       "status": "active",
-      "releases": 74,
+      "releases": 75,
       "active_assets": 1501,
-      "removed_assets": 6735,
-      "total_downloads": 1185004,
-      "latest_release_tag": "v0.6.1",
-      "latest_release_published_at": "2026-11-17T21:29:04Z"
+      "removed_assets": 6858,
+      "total_downloads": 1186215,
+      "latest_release_tag": "0.6.2-preview.1796756073+906a5a7",
+      "latest_release_published_at": "2026-12-08T19:02:02Z"
     },
     {
       "name": "tvarr",
