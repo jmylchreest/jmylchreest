@@ -3,12 +3,12 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 48 / 3.3k](https://github.com/jmylchreest/aide/releases) · [issues: 1](https://github.com/jmylchreest/aide/issues) · [PRs: 2](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 49 / 3.4k](https://github.com/jmylchreest/aide/releases) · [issues: 1](https://github.com/jmylchreest/aide/issues) · [PRs: 2](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★55, Rust)<br>
-  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 89 / 2.5k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 5](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.0`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 92 / 2.5k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 5](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -18,7 +18,7 @@
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.39`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 9 / 587](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.39`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 16 / 594](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -26,7 +26,7 @@
 ### Notable Projects
 
 - **[refind-btrfs-snapshots](https://github.com/jmylchreest/refind-btrfs-snapshots)** (★27, Go)<br>
-  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 323 / 2.8k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
+  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 332 / 2.8k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
 
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 422 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 525 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -66,7 +66,7 @@
   Lazy X11 ⇄ Wayland clipboard bridge for xwayland-satellite setups (niri and friends)
 
 - **[igmp](https://github.com/jmylchreest/igmp)** (★4, Go)<br>
-  <sub>[downloads: 0 / 90](https://github.com/jmylchreest/igmp/releases) · [issues: 0](https://github.com/jmylchreest/igmp/issues) · [PRs: 0](https://github.com/jmylchreest/igmp/pulls)</sub>
+  <sub>[downloads: 0 / 92](https://github.com/jmylchreest/igmp/releases) · [issues: 0](https://github.com/jmylchreest/igmp/issues) · [PRs: 0](https://github.com/jmylchreest/igmp/pulls)</sub>
 
   Lightweight/simple IGMPv2 Query daemon written in Golang.
 
@@ -77,6 +77,11 @@
   <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 164 / 164](https://github.com/jmylchreest/lobslaw/releases) · [issues: 20](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 4](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
+
+- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
+  <sub>[release: `v0.1.2`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 4 / 27](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+
+  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
 - **[tinct-plugins](https://github.com/jmylchreest/tinct-plugins)** (★2)<br>
   <sub>[issues: 0](https://github.com/jmylchreest/tinct-plugins/issues) · [PRs: 0](https://github.com/jmylchreest/tinct-plugins/pulls)</sub>
@@ -92,11 +97,6 @@
   <sub>[issues: 0](https://github.com/jmylchreest/aide-blueprints/issues) · [PRs: 0](https://github.com/jmylchreest/aide-blueprints/pulls)</sub>
 
   Personal aide blueprints for clear, natural technical writing
-
-- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.1`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 17 / 22](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
-
-  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
 
 ---

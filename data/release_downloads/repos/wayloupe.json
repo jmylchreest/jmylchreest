@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "wayloupe",
     "schema_version": 3,
-    "last_updated": "2026-12-09T23:42:55Z",
+    "last_updated": "2026-12-10T14:51:24Z",
     "repo_status": "active",
-    "releases": 2,
+    "releases": 3,
     "removed_releases": 0,
-    "active_assets": 4,
+    "active_assets": 6,
     "removed_assets": 0,
-    "total_downloads": 29
+    "total_downloads": 36
   },
   "releases": [
     {
@@ -63,7 +63,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-05T20:37:43Z",
           "updated_at": "2026-12-05T20:37:44Z",
-          "download_count": 17,
+          "download_count": 18,
           "first_seen": "2026-12-06T01:13:33Z",
           "status": "active"
         },
@@ -76,6 +76,40 @@
           "updated_at": "2026-12-05T20:37:44Z",
           "download_count": 4,
           "first_seen": "2026-12-06T01:13:33Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 476683986,
+      "tag_name": "v0.1.2",
+      "name": "Wayloupe v0.1.2",
+      "published_at": "2026-12-10T13:06:17Z",
+      "created_at": "2026-12-10T13:05:04Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 860430597,
+          "name": "wayloupe-v0.1.2-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 935372,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-10T13:06:16Z",
+          "updated_at": "2026-12-10T13:06:16Z",
+          "download_count": 4,
+          "first_seen": "2026-12-10T14:51:24Z",
+          "status": "active"
+        },
+        {
+          "id": 860430605,
+          "name": "wayloupe-v0.1.2-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 114,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-10T13:06:16Z",
+          "updated_at": "2026-12-10T13:06:17Z",
+          "download_count": 2,
+          "first_seen": "2026-12-10T14:51:24Z",
           "status": "active"
         }
       ]
