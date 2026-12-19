@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "aide",
     "schema_version": 3,
-    "last_updated": "2026-12-18T23:03:45Z",
+    "last_updated": "2026-12-19T02:38:02Z",
     "repo_status": "active",
-    "releases": 145,
+    "releases": 147,
     "removed_releases": 57,
-    "active_assets": 7496,
+    "active_assets": 7498,
     "removed_assets": 9123,
-    "total_downloads": 23323
+    "total_downloads": 23441
   },
   "releases": [
     {
@@ -172117,7 +172117,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-11-15T12:38:01Z",
           "updated_at": "2026-11-15T12:38:05Z",
-          "download_count": 511,
+          "download_count": 553,
           "first_seen": "2026-11-15T17:23:55Z",
           "status": "active"
         },
@@ -172590,7 +172590,7 @@
           "content_type": "text/plain",
           "created_at": "2026-11-15T12:38:01Z",
           "updated_at": "2026-11-15T12:38:01Z",
-          "download_count": 507,
+          "download_count": 549,
           "first_seen": "2026-11-15T17:23:55Z",
           "status": "active"
         },
@@ -192095,7 +192095,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:26Z",
           "updated_at": "2026-12-16T00:42:27Z",
-          "download_count": 2,
+          "download_count": 5,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -192403,7 +192403,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:26Z",
           "updated_at": "2026-12-16T00:42:27Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -192425,7 +192425,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:26Z",
           "updated_at": "2026-12-16T00:42:27Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -192557,7 +192557,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:26Z",
           "updated_at": "2026-12-16T00:42:28Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -192733,7 +192733,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:27Z",
           "updated_at": "2026-12-16T00:42:28Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -193184,7 +193184,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:27Z",
           "updated_at": "2026-12-16T00:42:29Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -193305,7 +193305,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:27Z",
           "updated_at": "2026-12-16T00:42:27Z",
-          "download_count": 3,
+          "download_count": 4,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -193404,7 +193404,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-16T00:42:27Z",
           "updated_at": "2026-12-16T00:42:27Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -193735,8 +193735,54 @@
           "content_type": "application/x-tar",
           "created_at": "2026-12-18T14:19:01Z",
           "updated_at": "2026-12-18T14:19:09Z",
-          "download_count": 5,
+          "download_count": 20,
           "first_seen": "2026-12-18T14:22:11Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 488669239,
+      "tag_name": "demo-media-2026-12-19",
+      "name": "AIDE demo recordings \u00b7 December 19",
+      "published_at": "2026-12-19T01:22:19Z",
+      "created_at": "2026-12-19T00:42:29Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 903874904,
+          "name": "demos.tar",
+          "size": 63549440,
+          "content_type": "application/x-tar",
+          "created_at": "2026-12-19T01:22:10Z",
+          "updated_at": "2026-12-19T01:22:17Z",
+          "download_count": 6,
+          "first_seen": "2026-12-19T02:38:02Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 488701088,
+      "tag_name": "demo-media-2026-12-19-swarm",
+      "name": "AIDE demos \u00b7 Swarm session update",
+      "published_at": "2026-12-19T02:19:24Z",
+      "created_at": "2026-12-19T02:13:34Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 904037897,
+          "name": "demos.tar",
+          "size": 64020480,
+          "content_type": "application/x-tar",
+          "created_at": "2026-12-19T02:19:16Z",
+          "updated_at": "2026-12-19T02:19:23Z",
+          "download_count": 3,
+          "first_seen": "2026-12-19T02:38:02Z",
           "status": "active"
         }
       ]
