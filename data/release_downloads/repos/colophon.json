@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "colophon",
     "schema_version": 3,
-    "last_updated": "2026-12-19T19:18:20Z",
+    "last_updated": "2026-12-19T22:31:36Z",
     "repo_status": "active",
-    "releases": 120,
+    "releases": 121,
     "removed_releases": 65,
-    "active_assets": 330,
+    "active_assets": 336,
     "removed_assets": 390,
-    "total_downloads": 2002
+    "total_downloads": 2050
   },
   "releases": [
     {
@@ -7002,7 +7002,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-12-04T22:40:10Z",
           "updated_at": "2026-12-04T22:40:11Z",
-          "download_count": 281,
+          "download_count": 289,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7024,7 +7024,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-04T22:40:10Z",
           "updated_at": "2026-12-04T22:40:11Z",
-          "download_count": 112,
+          "download_count": 115,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7046,7 +7046,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-04T22:40:11Z",
           "updated_at": "2026-12-04T22:40:12Z",
-          "download_count": 90,
+          "download_count": 93,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7057,7 +7057,7 @@
           "content_type": "application/zip",
           "created_at": "2026-12-04T22:40:11Z",
           "updated_at": "2026-12-04T22:40:12Z",
-          "download_count": 94,
+          "download_count": 97,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         }
@@ -7502,7 +7502,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-12T10:23:46Z",
           "updated_at": "2026-12-12T10:23:46Z",
-          "download_count": 119,
+          "download_count": 122,
           "first_seen": "2026-12-12T17:23:10Z",
           "status": "active"
         },
@@ -9610,7 +9610,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-12-15T12:02:58Z",
           "updated_at": "2026-12-15T12:02:58Z",
-          "download_count": 74,
+          "download_count": 78,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -9654,7 +9654,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-15T12:02:58Z",
           "updated_at": "2026-12-15T12:02:59Z",
-          "download_count": 77,
+          "download_count": 81,
           "first_seen": "2026-12-16T04:31:10Z",
           "status": "active"
         },
@@ -9777,7 +9777,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-12-17T01:18:27Z",
           "updated_at": "2026-12-17T01:18:27Z",
-          "download_count": 3,
+          "download_count": 6,
           "first_seen": "2026-12-17T03:30:36Z",
           "status": "active"
         },
@@ -9810,7 +9810,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-17T01:18:27Z",
           "updated_at": "2026-12-17T01:18:28Z",
-          "download_count": 6,
+          "download_count": 9,
           "first_seen": "2026-12-17T03:30:36Z",
           "status": "active"
         },
@@ -9823,6 +9823,84 @@
           "updated_at": "2026-12-17T01:18:28Z",
           "download_count": 2,
           "first_seen": "2026-12-17T03:30:36Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 489463370,
+      "tag_name": "v0.0.51",
+      "name": "v0.0.51",
+      "published_at": "2026-12-19T21:27:02Z",
+      "created_at": "2026-12-19T21:24:36Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 907779407,
+          "name": "colophon_0.0.51_linux_arm64.tar.gz",
+          "size": 10486854,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:01Z",
+          "download_count": 4,
+          "first_seen": "2026-12-19T22:31:36Z",
+          "status": "active"
+        },
+        {
+          "id": 907779410,
+          "name": "colophon_0.0.51_darwin_amd64.tar.gz",
+          "size": 11498739,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:01Z",
+          "download_count": 1,
+          "first_seen": "2026-12-19T22:31:36Z",
+          "status": "active"
+        },
+        {
+          "id": 907779413,
+          "name": "checksums.txt",
+          "size": 506,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:00Z",
+          "download_count": 2,
+          "first_seen": "2026-12-19T22:31:36Z",
+          "status": "active"
+        },
+        {
+          "id": 907779416,
+          "name": "colophon_0.0.51_darwin_arm64.tar.gz",
+          "size": 10807921,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:01Z",
+          "download_count": 1,
+          "first_seen": "2026-12-19T22:31:36Z",
+          "status": "active"
+        },
+        {
+          "id": 907779417,
+          "name": "colophon_0.0.51_linux_amd64.tar.gz",
+          "size": 11374024,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:01Z",
+          "download_count": 5,
+          "first_seen": "2026-12-19T22:31:36Z",
+          "status": "active"
+        },
+        {
+          "id": 907779456,
+          "name": "colophon_0.0.51_windows_amd64.zip",
+          "size": 11587444,
+          "content_type": "application/zip",
+          "created_at": "2026-12-19T21:27:00Z",
+          "updated_at": "2026-12-19T21:27:02Z",
+          "download_count": 1,
+          "first_seen": "2026-12-19T22:31:36Z",
           "status": "active"
         }
       ]
