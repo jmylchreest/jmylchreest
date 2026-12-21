@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-20T22:47:40Z",
-    "total_repos": 24,
+    "last_updated": "2026-12-21T02:38:16Z",
+    "total_repos": 25,
     "absent_repos": 0,
-    "total_releases": 692,
-    "total_assets": 29595,
-    "active_assets": 11240,
+    "total_releases": 693,
+    "total_assets": 29602,
+    "active_assets": 11247,
     "removed_assets": 18355,
-    "total_downloads": 1250876
+    "total_downloads": 1250986
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 151,
       "active_assets": 7669,
       "removed_assets": 9463,
-      "total_downloads": 24247,
+      "total_downloads": 24300,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-20T10:16:00Z"
     },
@@ -48,7 +48,7 @@
       "releases": 122,
       "active_assets": 336,
       "removed_assets": 396,
-      "total_downloads": 2160,
+      "total_downloads": 2202,
       "latest_release_tag": "v0.0.52-dev.1",
       "latest_release_published_at": "2026-12-20T19:46:50Z"
     },
@@ -133,6 +133,16 @@
       "latest_release_published_at": "2026-10-27T17:50:02Z"
     },
     {
+      "name": "recursh",
+      "status": "active",
+      "releases": 1,
+      "active_assets": 7,
+      "removed_assets": 0,
+      "total_downloads": 6,
+      "latest_release_tag": "v0.0.1",
+      "latest_release_published_at": "2026-12-21T02:26:32Z"
+    },
+    {
       "name": "refind-btrfs-snapshots",
       "status": "active",
       "releases": 35,
@@ -188,7 +198,7 @@
       "releases": 97,
       "active_assets": 363,
       "removed_assets": 557,
-      "total_downloads": 2811,
+      "total_downloads": 2819,
       "latest_release_tag": "v0.2.4",
       "latest_release_published_at": "2026-12-17T02:09:27Z"
     },
@@ -248,7 +258,7 @@
       "releases": 3,
       "active_assets": 6,
       "removed_assets": 0,
-      "total_downloads": 50,
+      "total_downloads": 51,
       "latest_release_tag": "v0.1.2",
       "latest_release_published_at": "2026-12-10T13:06:17Z"
     }

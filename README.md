@@ -3,12 +3,12 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.3.0`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 23 / 4k](https://github.com/jmylchreest/aide/releases) · [issues: 4](https://github.com/jmylchreest/aide/issues) · [PRs: 0](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.3.0`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 23 / 4k](https://github.com/jmylchreest/aide/releases) · [issues: 4](https://github.com/jmylchreest/aide/issues) · [PRs: 2](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★57, Rust)<br>
-  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 79 / 2.7k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 87 / 2.7k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -18,7 +18,7 @@
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.51`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 19 / 1.4k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 0](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.51`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 22 / 1.4k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 2](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -73,13 +73,23 @@
 
 ### Recently Active
 
+- **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
+  <sub>[issues: 0](https://github.com/jmylchreest/indicis/issues) · [PRs: 0](https://github.com/jmylchreest/indicis/pulls)</sub>
+
+  Embedded search for Rust applications and static sites, with pure Go and JavaScript readers, BM25 ranking and hybrid search.
+
+- **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
+  <sub>[release: `v0.0.1`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 2 / 2](https://github.com/jmylchreest/recursh/releases) · [issues: 2](https://github.com/jmylchreest/recursh/issues) · [PRs: 2](https://github.com/jmylchreest/recursh/pulls)</sub>
+
+  Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
+
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 251 / 251](https://github.com/jmylchreest/lobslaw/releases) · [issues: 55](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 13](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 251 / 251](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
 - **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
-  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 4](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
+  <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 0](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
 
   Record WoW encounters with OBS. Review deaths, boss markers and clips on Windows and Linux.
 
