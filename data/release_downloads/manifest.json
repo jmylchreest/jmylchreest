@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-21T02:38:16Z",
+    "last_updated": "2026-12-21T11:10:15Z",
     "total_repos": 25,
     "absent_repos": 0,
-    "total_releases": 693,
-    "total_assets": 29602,
-    "active_assets": 11247,
-    "removed_assets": 18355,
-    "total_downloads": 1250986
+    "total_releases": 699,
+    "total_assets": 29640,
+    "active_assets": 11267,
+    "removed_assets": 18373,
+    "total_downloads": 1251956
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 151,
       "active_assets": 7669,
       "removed_assets": 9463,
-      "total_downloads": 24300,
+      "total_downloads": 24317,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-20T10:16:00Z"
     },
@@ -45,12 +45,12 @@
     {
       "name": "colophon",
       "status": "active",
-      "releases": 122,
-      "active_assets": 336,
-      "removed_assets": 396,
-      "total_downloads": 2202,
-      "latest_release_tag": "v0.0.52-dev.1",
-      "latest_release_published_at": "2026-12-20T19:46:50Z"
+      "releases": 126,
+      "active_assets": 342,
+      "removed_assets": 414,
+      "total_downloads": 2310,
+      "latest_release_tag": "v0.0.52",
+      "latest_release_published_at": "2026-12-21T09:23:14Z"
     },
     {
       "name": "go-decluttarr",
@@ -108,7 +108,7 @@
       "releases": 1,
       "active_assets": 8,
       "removed_assets": 0,
-      "total_downloads": 251,
+      "total_downloads": 271,
       "latest_release_tag": "models-all-MiniLM-L6-v2",
       "latest_release_published_at": "2026-08-20T12:54:00Z"
     },
@@ -135,12 +135,12 @@
     {
       "name": "recursh",
       "status": "active",
-      "releases": 1,
-      "active_assets": 7,
+      "releases": 3,
+      "active_assets": 21,
       "removed_assets": 0,
-      "total_downloads": 6,
-      "latest_release_tag": "v0.0.1",
-      "latest_release_published_at": "2026-12-21T02:26:32Z"
+      "total_downloads": 51,
+      "latest_release_tag": "v0.0.3",
+      "latest_release_published_at": "2026-12-21T03:50:32Z"
     },
     {
       "name": "refind-btrfs-snapshots",
@@ -228,7 +228,7 @@
       "releases": 78,
       "active_assets": 1527,
       "removed_assets": 7201,
-      "total_downloads": 1208404,
+      "total_downloads": 1209183,
       "latest_release_tag": "0.6.3-preview.1796774914+1c14546",
       "latest_release_published_at": "2026-12-09T00:15:42Z"
     },
@@ -258,7 +258,7 @@
       "releases": 3,
       "active_assets": 6,
       "removed_assets": 0,
-      "total_downloads": 51,
+      "total_downloads": 52,
       "latest_release_tag": "v0.1.2",
       "latest_release_published_at": "2026-12-10T13:06:17Z"
     }

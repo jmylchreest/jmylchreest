@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "colophon",
     "schema_version": 3,
-    "last_updated": "2026-12-21T02:38:16Z",
+    "last_updated": "2026-12-21T11:10:15Z",
     "repo_status": "active",
-    "releases": 122,
-    "removed_releases": 66,
-    "active_assets": 336,
-    "removed_assets": 396,
-    "total_downloads": 2202
+    "releases": 126,
+    "removed_releases": 69,
+    "active_assets": 342,
+    "removed_assets": 414,
+    "total_downloads": 2310
   },
   "releases": [
     {
@@ -7002,7 +7002,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-12-04T22:40:10Z",
           "updated_at": "2026-12-04T22:40:11Z",
-          "download_count": 317,
+          "download_count": 343,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7024,7 +7024,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-04T22:40:10Z",
           "updated_at": "2026-12-04T22:40:11Z",
-          "download_count": 126,
+          "download_count": 136,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7035,7 +7035,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-04T22:40:11Z",
           "updated_at": "2026-12-04T22:40:12Z",
-          "download_count": 10,
+          "download_count": 12,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7046,7 +7046,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-04T22:40:11Z",
           "updated_at": "2026-12-04T22:40:12Z",
-          "download_count": 101,
+          "download_count": 109,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         },
@@ -7057,7 +7057,7 @@
           "content_type": "application/zip",
           "created_at": "2026-12-04T22:40:11Z",
           "updated_at": "2026-12-04T22:40:12Z",
-          "download_count": 106,
+          "download_count": 114,
           "first_seen": "2026-12-05T02:04:08Z",
           "status": "active"
         }
@@ -9374,7 +9374,8 @@
       "created_at": "2026-12-15T01:01:52Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-21T11:10:15Z",
       "assets": [
         {
           "id": 882595083,
@@ -9385,7 +9386,8 @@
           "updated_at": "2026-12-15T01:04:07Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 882595085,
@@ -9396,7 +9398,8 @@
           "updated_at": "2026-12-15T01:04:07Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 882595086,
@@ -9407,7 +9410,8 @@
           "updated_at": "2026-12-15T01:04:06Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 882595087,
@@ -9418,7 +9422,8 @@
           "updated_at": "2026-12-15T01:04:07Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 882595090,
@@ -9429,7 +9434,8 @@
           "updated_at": "2026-12-15T01:04:07Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 882595136,
@@ -9440,7 +9446,8 @@
           "updated_at": "2026-12-15T01:04:08Z",
           "download_count": 1,
           "first_seen": "2026-12-15T08:56:23Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         }
       ]
     },
@@ -9452,7 +9459,8 @@
       "created_at": "2026-12-15T11:52:34Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-21T11:10:15Z",
       "assets": [
         {
           "id": 884886855,
@@ -9463,7 +9471,8 @@
           "updated_at": "2026-12-15T11:55:07Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884886857,
@@ -9474,7 +9483,8 @@
           "updated_at": "2026-12-15T11:55:06Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884886858,
@@ -9485,7 +9495,8 @@
           "updated_at": "2026-12-15T11:55:07Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884886861,
@@ -9496,7 +9507,8 @@
           "updated_at": "2026-12-15T11:55:07Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884886863,
@@ -9507,7 +9519,8 @@
           "updated_at": "2026-12-15T11:55:07Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884886913,
@@ -9518,7 +9531,8 @@
           "updated_at": "2026-12-15T11:55:08Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         }
       ]
     },
@@ -9530,7 +9544,8 @@
       "created_at": "2026-12-15T12:00:24Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-21T11:10:15Z",
       "assets": [
         {
           "id": 884916145,
@@ -9541,7 +9556,8 @@
           "updated_at": "2026-12-15T12:02:55Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884916146,
@@ -9552,7 +9568,8 @@
           "updated_at": "2026-12-15T12:02:54Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884916149,
@@ -9563,7 +9580,8 @@
           "updated_at": "2026-12-15T12:02:55Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884916150,
@@ -9574,7 +9592,8 @@
           "updated_at": "2026-12-15T12:02:54Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884916154,
@@ -9585,7 +9604,8 @@
           "updated_at": "2026-12-15T12:02:54Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         },
         {
           "id": 884916184,
@@ -9596,7 +9616,8 @@
           "updated_at": "2026-12-15T12:02:55Z",
           "download_count": 1,
           "first_seen": "2026-12-16T04:31:10Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T11:10:15Z"
         }
       ]
     },
@@ -9873,7 +9894,7 @@
           "content_type": "text/plain; charset=utf-8",
           "created_at": "2026-12-19T21:27:00Z",
           "updated_at": "2026-12-19T21:27:00Z",
-          "download_count": 11,
+          "download_count": 18,
           "first_seen": "2026-12-19T22:31:36Z",
           "status": "active"
         },
@@ -9895,7 +9916,7 @@
           "content_type": "application/x-gtar",
           "created_at": "2026-12-19T21:27:00Z",
           "updated_at": "2026-12-19T21:27:01Z",
-          "download_count": 15,
+          "download_count": 22,
           "first_seen": "2026-12-19T22:31:36Z",
           "status": "active"
         },
@@ -9986,6 +10007,318 @@
           "updated_at": "2026-12-20T19:46:49Z",
           "download_count": 1,
           "first_seen": "2026-12-20T22:47:40Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 490643357,
+      "tag_name": "v0.0.52-dev.4",
+      "name": "Snapshot 0.0.52-dev.4+5797c3e",
+      "published_at": "2026-12-21T03:01:29Z",
+      "created_at": "2026-12-21T02:58:45Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 913714288,
+          "name": "colophon_0.0.52-dev.4+5797c3e_linux_amd64.tar.gz",
+          "size": 11377691,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:01:26Z",
+          "updated_at": "2026-12-21T03:01:27Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913714289,
+          "name": "colophon_0.0.52-dev.4+5797c3e_darwin_amd64.tar.gz",
+          "size": 11501244,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:01:26Z",
+          "updated_at": "2026-12-21T03:01:27Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913714292,
+          "name": "checksums.txt",
+          "size": 576,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-21T03:01:26Z",
+          "updated_at": "2026-12-21T03:01:27Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913714293,
+          "name": "colophon_0.0.52-dev.4+5797c3e_linux_arm64.tar.gz",
+          "size": 10489715,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:01:26Z",
+          "updated_at": "2026-12-21T03:01:28Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913714294,
+          "name": "colophon_0.0.52-dev.4+5797c3e_darwin_arm64.tar.gz",
+          "size": 10812464,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:01:26Z",
+          "updated_at": "2026-12-21T03:01:28Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913714320,
+          "name": "colophon_0.0.52-dev.4+5797c3e_windows_amd64.zip",
+          "size": 11592548,
+          "content_type": "application/zip",
+          "created_at": "2026-12-21T03:01:27Z",
+          "updated_at": "2026-12-21T03:01:28Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 490648588,
+      "tag_name": "v0.0.52-dev.5",
+      "name": "Snapshot 0.0.52-dev.5+f2870ff",
+      "published_at": "2026-12-21T03:09:12Z",
+      "created_at": "2026-12-21T03:06:40Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 913736541,
+          "name": "colophon_0.0.52-dev.5+f2870ff_darwin_amd64.tar.gz",
+          "size": 11510654,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:09:09Z",
+          "updated_at": "2026-12-21T03:09:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913736543,
+          "name": "checksums.txt",
+          "size": 576,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-21T03:09:09Z",
+          "updated_at": "2026-12-21T03:09:09Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913736546,
+          "name": "colophon_0.0.52-dev.5+f2870ff_darwin_arm64.tar.gz",
+          "size": 10818716,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:09:09Z",
+          "updated_at": "2026-12-21T03:09:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913736549,
+          "name": "colophon_0.0.52-dev.5+f2870ff_linux_arm64.tar.gz",
+          "size": 10499338,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:09:09Z",
+          "updated_at": "2026-12-21T03:09:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913736555,
+          "name": "colophon_0.0.52-dev.5+f2870ff_linux_amd64.tar.gz",
+          "size": 11387756,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:09:09Z",
+          "updated_at": "2026-12-21T03:09:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913736574,
+          "name": "colophon_0.0.52-dev.5+f2870ff_windows_amd64.zip",
+          "size": 11599809,
+          "content_type": "application/zip",
+          "created_at": "2026-12-21T03:09:10Z",
+          "updated_at": "2026-12-21T03:09:11Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 490675189,
+      "tag_name": "v0.0.52-dev.6",
+      "name": "Snapshot 0.0.52-dev.6+1b97984",
+      "published_at": "2026-12-21T03:47:50Z",
+      "created_at": "2026-12-21T03:44:57Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 913860989,
+          "name": "colophon_0.0.52-dev.6+1b97984_linux_amd64.tar.gz",
+          "size": 11427170,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:47:47Z",
+          "updated_at": "2026-12-21T03:47:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913860990,
+          "name": "colophon_0.0.52-dev.6+1b97984_linux_arm64.tar.gz",
+          "size": 10539321,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:47:47Z",
+          "updated_at": "2026-12-21T03:47:48Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913860991,
+          "name": "colophon_0.0.52-dev.6+1b97984_darwin_amd64.tar.gz",
+          "size": 11549841,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:47:47Z",
+          "updated_at": "2026-12-21T03:47:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913860995,
+          "name": "checksums.txt",
+          "size": 576,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-21T03:47:47Z",
+          "updated_at": "2026-12-21T03:47:47Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913861002,
+          "name": "colophon_0.0.52-dev.6+1b97984_darwin_arm64.tar.gz",
+          "size": 10858407,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T03:47:47Z",
+          "updated_at": "2026-12-21T03:47:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 913861040,
+          "name": "colophon_0.0.52-dev.6+1b97984_windows_amd64.zip",
+          "size": 11639637,
+          "content_type": "application/zip",
+          "created_at": "2026-12-21T03:47:48Z",
+          "updated_at": "2026-12-21T03:47:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 490959726,
+      "tag_name": "v0.0.52",
+      "name": "v0.0.52",
+      "published_at": "2026-12-21T09:23:14Z",
+      "created_at": "2026-12-21T09:20:41Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 915012218,
+          "name": "colophon_0.0.52_linux_arm64.tar.gz",
+          "size": 10539167,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T09:23:10Z",
+          "updated_at": "2026-12-21T09:23:12Z",
+          "download_count": 5,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 915012220,
+          "name": "checksums.txt",
+          "size": 506,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-21T09:23:10Z",
+          "updated_at": "2026-12-21T09:23:11Z",
+          "download_count": 4,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 915012224,
+          "name": "colophon_0.0.52_darwin_arm64.tar.gz",
+          "size": 10857316,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T09:23:10Z",
+          "updated_at": "2026-12-21T09:23:12Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 915012225,
+          "name": "colophon_0.0.52_linux_amd64.tar.gz",
+          "size": 11427298,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T09:23:10Z",
+          "updated_at": "2026-12-21T09:23:12Z",
+          "download_count": 7,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 915012232,
+          "name": "colophon_0.0.52_darwin_amd64.tar.gz",
+          "size": 11551523,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-21T09:23:11Z",
+          "updated_at": "2026-12-21T09:23:12Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T11:10:15Z",
+          "status": "active"
+        },
+        {
+          "id": 915012270,
+          "name": "colophon_0.0.52_windows_amd64.zip",
+          "size": 11639526,
+          "content_type": "application/zip",
+          "created_at": "2026-12-21T09:23:11Z",
+          "updated_at": "2026-12-21T09:23:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T11:10:15Z",
           "status": "active"
         }
       ]
