@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "aide",
     "schema_version": 3,
-    "last_updated": "2026-12-21T11:10:15Z",
+    "last_updated": "2026-12-21T20:27:19Z",
     "repo_status": "active",
-    "releases": 151,
-    "removed_releases": 59,
-    "active_assets": 7669,
-    "removed_assets": 9463,
-    "total_downloads": 24317
+    "releases": 153,
+    "removed_releases": 60,
+    "active_assets": 7839,
+    "removed_assets": 9633,
+    "total_downloads": 24984
   },
   "releases": [
     {
@@ -137646,7 +137646,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-08-26T13:06:54Z",
           "updated_at": "2026-08-26T13:07:00Z",
-          "download_count": 29,
+          "download_count": 32,
           "first_seen": "2026-08-26T13:51:52Z",
           "status": "active"
         },
@@ -172117,7 +172117,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-11-15T12:38:01Z",
           "updated_at": "2026-11-15T12:38:05Z",
-          "download_count": 674,
+          "download_count": 718,
           "first_seen": "2026-11-15T17:23:55Z",
           "status": "active"
         },
@@ -172590,7 +172590,7 @@
           "content_type": "text/plain",
           "created_at": "2026-11-15T12:38:01Z",
           "updated_at": "2026-11-15T12:38:01Z",
-          "download_count": 670,
+          "download_count": 714,
           "first_seen": "2026-11-15T17:23:55Z",
           "status": "active"
         },
@@ -191500,7 +191500,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-12-13T00:59:25Z",
           "updated_at": "2026-12-13T01:00:46Z",
-          "download_count": 3,
+          "download_count": 4,
           "first_seen": "2026-12-13T07:04:14Z",
           "status": "active"
         },
@@ -193975,7 +193975,7 @@
           "content_type": "application/x-tar",
           "created_at": "2026-12-19T09:45:07Z",
           "updated_at": "2026-12-19T09:45:14Z",
-          "download_count": 36,
+          "download_count": 57,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         }
@@ -196062,7 +196062,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:33Z",
           "updated_at": "2026-12-19T15:27:34Z",
-          "download_count": 9,
+          "download_count": 10,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -196447,7 +196447,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-12-19T15:27:34Z",
           "updated_at": "2026-12-19T15:28:48Z",
-          "download_count": 4,
+          "download_count": 9,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -196502,7 +196502,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:34Z",
           "updated_at": "2026-12-19T15:27:34Z",
-          "download_count": 14,
+          "download_count": 17,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -196568,7 +196568,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:34Z",
           "updated_at": "2026-12-19T15:27:34Z",
-          "download_count": 9,
+          "download_count": 11,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -197217,7 +197217,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:34Z",
           "updated_at": "2026-12-19T15:27:35Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -197470,7 +197470,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:35Z",
           "updated_at": "2026-12-19T15:27:36Z",
-          "download_count": 12,
+          "download_count": 15,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -197503,7 +197503,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-19T15:27:35Z",
           "updated_at": "2026-12-19T15:27:35Z",
-          "download_count": 7,
+          "download_count": 9,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -197624,7 +197624,7 @@
           "content_type": "text/plain",
           "created_at": "2026-12-19T15:27:35Z",
           "updated_at": "2026-12-19T15:27:35Z",
-          "download_count": 2,
+          "download_count": 3,
           "first_seen": "2026-12-19T15:35:47Z",
           "status": "active"
         },
@@ -197924,7 +197924,8 @@
       "created_at": "2026-12-20T07:45:46Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-21T20:27:19Z",
       "assets": [
         {
           "id": 910091877,
@@ -197935,7 +197936,8 @@
           "updated_at": "2026-12-20T10:17:12Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091878,
@@ -197946,7 +197948,8 @@
           "updated_at": "2026-12-20T10:17:25Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091879,
@@ -197957,7 +197960,8 @@
           "updated_at": "2026-12-20T10:17:14Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091880,
@@ -197968,7 +197972,8 @@
           "updated_at": "2026-12-20T10:16:53Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091881,
@@ -197979,7 +197984,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091882,
@@ -197990,7 +197996,8 @@
           "updated_at": "2026-12-20T10:17:10Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091883,
@@ -198001,7 +198008,8 @@
           "updated_at": "2026-12-20T10:16:51Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091884,
@@ -198012,7 +198020,8 @@
           "updated_at": "2026-12-20T10:16:48Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091885,
@@ -198023,7 +198032,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091886,
@@ -198034,7 +198044,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091887,
@@ -198045,7 +198056,8 @@
           "updated_at": "2026-12-20T10:16:49Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091888,
@@ -198056,7 +198068,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091889,
@@ -198067,7 +198080,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091890,
@@ -198078,7 +198092,8 @@
           "updated_at": "2026-12-20T10:17:25Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091891,
@@ -198089,7 +198104,8 @@
           "updated_at": "2026-12-20T10:17:12Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091892,
@@ -198100,7 +198116,8 @@
           "updated_at": "2026-12-20T10:17:23Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091893,
@@ -198111,7 +198128,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091894,
@@ -198122,7 +198140,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091896,
@@ -198133,7 +198152,8 @@
           "updated_at": "2026-12-20T10:17:09Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091897,
@@ -198144,7 +198164,8 @@
           "updated_at": "2026-12-20T10:17:21Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091898,
@@ -198155,7 +198176,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091899,
@@ -198166,7 +198188,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091900,
@@ -198177,7 +198200,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091901,
@@ -198188,7 +198212,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091902,
@@ -198199,7 +198224,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091903,
@@ -198210,7 +198236,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091905,
@@ -198221,7 +198248,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091906,
@@ -198232,7 +198260,8 @@
           "updated_at": "2026-12-20T10:16:53Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091907,
@@ -198243,7 +198272,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091908,
@@ -198254,7 +198284,8 @@
           "updated_at": "2026-12-20T10:16:49Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091909,
@@ -198265,7 +198296,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091910,
@@ -198276,7 +198308,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091915,
@@ -198287,7 +198320,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091916,
@@ -198298,7 +198332,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091917,
@@ -198309,7 +198344,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091918,
@@ -198320,7 +198356,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091919,
@@ -198331,7 +198368,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091920,
@@ -198342,7 +198380,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091921,
@@ -198353,7 +198392,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091922,
@@ -198364,7 +198404,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091923,
@@ -198375,7 +198416,8 @@
           "updated_at": "2026-12-20T10:16:02Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091924,
@@ -198386,7 +198428,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091926,
@@ -198397,7 +198440,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091927,
@@ -198408,7 +198452,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091928,
@@ -198419,7 +198464,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091930,
@@ -198430,7 +198476,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091932,
@@ -198441,7 +198488,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091934,
@@ -198452,7 +198500,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091935,
@@ -198463,7 +198512,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091936,
@@ -198474,7 +198524,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091937,
@@ -198485,7 +198536,8 @@
           "updated_at": "2026-12-20T10:17:08Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091938,
@@ -198496,7 +198548,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091940,
@@ -198507,7 +198560,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091943,
@@ -198518,7 +198572,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091944,
@@ -198529,7 +198584,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091946,
@@ -198540,7 +198596,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091947,
@@ -198551,7 +198608,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091948,
@@ -198562,7 +198620,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091949,
@@ -198573,7 +198632,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091951,
@@ -198584,7 +198644,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091952,
@@ -198595,7 +198656,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091953,
@@ -198606,7 +198668,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091954,
@@ -198617,7 +198680,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091955,
@@ -198628,7 +198692,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091956,
@@ -198639,7 +198704,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091957,
@@ -198650,7 +198716,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091959,
@@ -198661,7 +198728,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091960,
@@ -198672,7 +198740,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091961,
@@ -198683,7 +198752,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091962,
@@ -198694,7 +198764,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091965,
@@ -198705,7 +198776,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091966,
@@ -198716,7 +198788,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091967,
@@ -198727,7 +198800,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091968,
@@ -198738,7 +198812,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091969,
@@ -198749,7 +198824,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091970,
@@ -198760,7 +198836,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091972,
@@ -198771,7 +198848,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091973,
@@ -198782,7 +198860,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091974,
@@ -198793,7 +198872,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091975,
@@ -198804,7 +198884,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091976,
@@ -198815,7 +198896,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091977,
@@ -198826,7 +198908,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091978,
@@ -198837,7 +198920,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091981,
@@ -198848,7 +198932,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091982,
@@ -198859,7 +198944,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091985,
@@ -198870,7 +198956,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091986,
@@ -198881,7 +198968,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091987,
@@ -198892,7 +198980,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091988,
@@ -198903,7 +198992,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091989,
@@ -198914,7 +199004,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091990,
@@ -198925,7 +199016,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091994,
@@ -198936,7 +199028,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091995,
@@ -198947,7 +199040,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910091999,
@@ -198958,7 +199052,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092000,
@@ -198969,7 +199064,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092001,
@@ -198980,7 +199076,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092004,
@@ -198991,7 +199088,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092005,
@@ -199002,7 +199100,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092006,
@@ -199013,7 +199112,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092007,
@@ -199024,7 +199124,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092008,
@@ -199035,7 +199136,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092009,
@@ -199046,7 +199148,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092013,
@@ -199057,7 +199160,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092015,
@@ -199068,7 +199172,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092016,
@@ -199079,7 +199184,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092017,
@@ -199090,7 +199196,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092020,
@@ -199101,7 +199208,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092021,
@@ -199112,7 +199220,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092022,
@@ -199123,7 +199232,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092023,
@@ -199134,7 +199244,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092024,
@@ -199145,7 +199256,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092027,
@@ -199156,7 +199268,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092029,
@@ -199167,7 +199280,8 @@
           "updated_at": "2026-12-20T10:17:22Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092030,
@@ -199178,7 +199292,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092031,
@@ -199189,7 +199304,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092032,
@@ -199200,7 +199316,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092033,
@@ -199211,7 +199328,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092034,
@@ -199222,7 +199340,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092035,
@@ -199233,7 +199352,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092037,
@@ -199244,7 +199364,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092038,
@@ -199255,7 +199376,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092039,
@@ -199266,7 +199388,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092040,
@@ -199277,7 +199400,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092041,
@@ -199288,7 +199412,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092042,
@@ -199299,7 +199424,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092044,
@@ -199310,7 +199436,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092045,
@@ -199321,7 +199448,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092046,
@@ -199332,7 +199460,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092047,
@@ -199343,7 +199472,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092048,
@@ -199354,7 +199484,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092050,
@@ -199365,7 +199496,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092052,
@@ -199376,7 +199508,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092058,
@@ -199387,7 +199520,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092059,
@@ -199398,7 +199532,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092060,
@@ -199409,7 +199544,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092063,
@@ -199420,7 +199556,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092064,
@@ -199431,7 +199568,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092066,
@@ -199442,7 +199580,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092067,
@@ -199453,7 +199592,8 @@
           "updated_at": "2026-12-20T10:16:03Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092069,
@@ -199464,7 +199604,8 @@
           "updated_at": "2026-12-20T10:17:24Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092070,
@@ -199475,7 +199616,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092071,
@@ -199486,7 +199628,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092072,
@@ -199497,7 +199640,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092075,
@@ -199508,7 +199652,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092077,
@@ -199519,7 +199664,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092078,
@@ -199530,7 +199676,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092079,
@@ -199541,7 +199688,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092081,
@@ -199552,7 +199700,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092083,
@@ -199563,7 +199712,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092100,
@@ -199574,7 +199724,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092116,
@@ -199585,7 +199736,8 @@
           "updated_at": "2026-12-20T10:16:04Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092141,
@@ -199596,7 +199748,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092143,
@@ -199607,7 +199760,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092145,
@@ -199618,7 +199772,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092147,
@@ -199629,7 +199784,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092151,
@@ -199640,7 +199796,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092153,
@@ -199651,7 +199808,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092166,
@@ -199662,7 +199820,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092178,
@@ -199673,7 +199832,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092188,
@@ -199684,7 +199844,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092218,
@@ -199695,7 +199856,8 @@
           "updated_at": "2026-12-20T10:16:05Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092225,
@@ -199706,7 +199868,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092226,
@@ -199717,7 +199880,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092233,
@@ -199728,7 +199892,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092242,
@@ -199739,7 +199904,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092245,
@@ -199750,7 +199916,8 @@
           "updated_at": "2026-12-20T10:16:06Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092259,
@@ -199761,7 +199928,8 @@
           "updated_at": "2026-12-20T10:16:07Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092271,
@@ -199772,7 +199940,8 @@
           "updated_at": "2026-12-20T10:16:07Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092272,
@@ -199783,7 +199952,8 @@
           "updated_at": "2026-12-20T10:16:07Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
         },
         {
           "id": 910092274,
@@ -199794,6 +199964,3771 @@
           "updated_at": "2026-12-20T10:16:07Z",
           "download_count": 1,
           "first_seen": "2026-12-20T13:45:38Z",
+          "status": "removed",
+          "removed_at": "2026-12-21T20:27:19Z"
+        }
+      ]
+    },
+    {
+      "id": 491141088,
+      "tag_name": "snapshot",
+      "name": "Development Snapshot",
+      "published_at": "2026-12-21T11:59:12Z",
+      "created_at": "2026-12-21T01:03:30Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 915636710,
+          "name": "aide-darwin-arm64",
+          "size": 77708402,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:39Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636712,
+          "name": "aide-grammar-csharp-snapshot-darwin-amd64.tar.gz",
+          "size": 347535,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636714,
+          "name": "aide-grammar-csharp-snapshot-windows-amd64.tar.gz",
+          "size": 464507,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636715,
+          "name": "aide-grammar-clojure-snapshot-darwin-amd64.tar.gz",
+          "size": 24890,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636716,
+          "name": "aide-grammar-css-snapshot-linux-arm64.tar.gz",
+          "size": 23744,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636717,
+          "name": "aide-darwin-amd64",
+          "size": 83710736,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:43Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636718,
+          "name": "aide-grammar-clojure-snapshot-darwin-arm64.tar.gz",
+          "size": 26136,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636719,
+          "name": "aide-grammar-clojure-snapshot-windows-arm64.tar.gz",
+          "size": 123262,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636720,
+          "name": "aide-grammar-bash-snapshot-darwin-amd64.tar.gz",
+          "size": 187598,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636721,
+          "name": "aide-grammar-csharp-snapshot-windows-arm64.tar.gz",
+          "size": 446809,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636722,
+          "name": "aide-grammar-bash-snapshot-linux-arm64.tar.gz",
+          "size": 185887,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636723,
+          "name": "aide-grammar-clojure-snapshot-windows-amd64.tar.gz",
+          "size": 140684,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636727,
+          "name": "aide-grammar-dart-snapshot-darwin-amd64.tar.gz",
+          "size": 125982,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636729,
+          "name": "aide-grammar-bash-snapshot-linux-amd64.tar.gz",
+          "size": 186570,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 6,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636731,
+          "name": "aide-grammar-bash-snapshot-darwin-arm64.tar.gz",
+          "size": 196393,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636732,
+          "name": "aide-grammar-csharp-snapshot-darwin-arm64.tar.gz",
+          "size": 390322,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636734,
+          "name": "aide-grammar-clojure-snapshot-linux-arm64.tar.gz",
+          "size": 24530,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636735,
+          "name": "aide-grammar-bash-snapshot-windows-amd64.tar.gz",
+          "size": 302813,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636736,
+          "name": "aide-grammar-dart-snapshot-linux-amd64.tar.gz",
+          "size": 129931,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636737,
+          "name": "aide-grammar-elixir-snapshot-linux-arm64.tar.gz",
+          "size": 154860,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636738,
+          "name": "aide-grammar-css-snapshot-darwin-amd64.tar.gz",
+          "size": 23788,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636740,
+          "name": "aide-grammar-dart-snapshot-windows-amd64.tar.gz",
+          "size": 243764,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636741,
+          "name": "aide-grammar-css-snapshot-windows-arm64.tar.gz",
+          "size": 121932,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636742,
+          "name": "aide-grammar-elixir-snapshot-darwin-amd64.tar.gz",
+          "size": 152576,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636743,
+          "name": "aide-grammar-css-snapshot-linux-amd64.tar.gz",
+          "size": 23690,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636744,
+          "name": "aide-grammar-elixir-snapshot-linux-amd64.tar.gz",
+          "size": 154887,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636745,
+          "name": "aide-grammar-dart-snapshot-windows-arm64.tar.gz",
+          "size": 224841,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636747,
+          "name": "aide-grammar-erlang-snapshot-linux-amd64.tar.gz",
+          "size": 50355,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636748,
+          "name": "aide-grammar-elixir-snapshot-darwin-arm64.tar.gz",
+          "size": 163527,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636749,
+          "name": "aide-grammar-elm-snapshot-linux-amd64.tar.gz",
+          "size": 44711,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636750,
+          "name": "aide-grammar-clojure-snapshot-linux-amd64.tar.gz",
+          "size": 24926,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636751,
+          "name": "aide-grammar-csharp-snapshot-linux-amd64.tar.gz",
+          "size": 347817,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636752,
+          "name": "aide-grammar-elm-snapshot-darwin-arm64.tar.gz",
+          "size": 43862,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636753,
+          "name": "aide-grammar-elixir-snapshot-windows-arm64.tar.gz",
+          "size": 254253,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636754,
+          "name": "aide-grammar-erlang-snapshot-windows-amd64.tar.gz",
+          "size": 165548,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636755,
+          "name": "aide-grammar-bash-snapshot-windows-arm64.tar.gz",
+          "size": 283564,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636756,
+          "name": "aide-grammar-csharp-snapshot-linux-arm64.tar.gz",
+          "size": 349167,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636757,
+          "name": "aide-grammar-elm-snapshot-windows-arm64.tar.gz",
+          "size": 140697,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636758,
+          "name": "aide-grammar-elixir-snapshot-windows-amd64.tar.gz",
+          "size": 271669,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636759,
+          "name": "aide-grammar-erlang-snapshot-darwin-amd64.tar.gz",
+          "size": 49929,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636761,
+          "name": "aide-grammar-haskell-snapshot-darwin-arm64.tar.gz",
+          "size": 332918,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636762,
+          "name": "aide-grammar-kotlin-snapshot-linux-arm64.tar.gz",
+          "size": 306518,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636763,
+          "name": "aide-grammar-groovy-snapshot-darwin-amd64.tar.gz",
+          "size": 101699,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636764,
+          "name": "aide-grammar-dart-snapshot-darwin-arm64.tar.gz",
+          "size": 134524,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636765,
+          "name": "aide-grammar-erlang-snapshot-darwin-arm64.tar.gz",
+          "size": 53346,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636766,
+          "name": "aide-grammar-dart-snapshot-linux-arm64.tar.gz",
+          "size": 127938,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636767,
+          "name": "aide-grammar-groovy-snapshot-linux-amd64.tar.gz",
+          "size": 104173,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636768,
+          "name": "aide-grammar-erlang-snapshot-linux-arm64.tar.gz",
+          "size": 50758,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636769,
+          "name": "aide-grammar-erlang-snapshot-windows-arm64.tar.gz",
+          "size": 148611,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636770,
+          "name": "aide-grammar-kotlin-snapshot-darwin-amd64.tar.gz",
+          "size": 308111,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636771,
+          "name": "aide-grammar-css-snapshot-darwin-arm64.tar.gz",
+          "size": 24890,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636772,
+          "name": "aide-grammar-haskell-snapshot-windows-arm64.tar.gz",
+          "size": 404882,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636773,
+          "name": "aide-grammar-haskell-snapshot-darwin-amd64.tar.gz",
+          "size": 304765,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636774,
+          "name": "aide-grammar-groovy-snapshot-linux-arm64.tar.gz",
+          "size": 103432,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636775,
+          "name": "aide-grammar-elm-snapshot-windows-amd64.tar.gz",
+          "size": 159367,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636776,
+          "name": "aide-grammar-html-snapshot-windows-amd64.tar.gz",
+          "size": 124576,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636778,
+          "name": "aide-grammar-hcl-snapshot-windows-amd64.tar.gz",
+          "size": 139015,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636779,
+          "name": "aide-grammar-css-snapshot-windows-amd64.tar.gz",
+          "size": 139034,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636780,
+          "name": "aide-grammar-haskell-snapshot-linux-arm64.tar.gz",
+          "size": 308326,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636781,
+          "name": "aide-grammar-html-snapshot-windows-arm64.tar.gz",
+          "size": 107457,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636782,
+          "name": "aide-grammar-html-snapshot-linux-arm64.tar.gz",
+          "size": 9036,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636783,
+          "name": "aide-grammar-elm-snapshot-linux-arm64.tar.gz",
+          "size": 43021,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636784,
+          "name": "aide-grammar-kotlin-snapshot-windows-amd64.tar.gz",
+          "size": 422966,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636785,
+          "name": "aide-grammar-hcl-snapshot-darwin-amd64.tar.gz",
+          "size": 22871,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636788,
+          "name": "aide-grammar-ocaml-snapshot-windows-amd64.tar.gz",
+          "size": 520999,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636789,
+          "name": "aide-grammar-kotlin-snapshot-darwin-arm64.tar.gz",
+          "size": 332309,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636790,
+          "name": "aide-grammar-haskell-snapshot-windows-amd64.tar.gz",
+          "size": 422478,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636791,
+          "name": "aide-grammar-hcl-snapshot-windows-arm64.tar.gz",
+          "size": 121138,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636792,
+          "name": "aide-grammar-html-snapshot-linux-amd64.tar.gz",
+          "size": 9320,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636793,
+          "name": "aide-grammar-elm-snapshot-darwin-amd64.tar.gz",
+          "size": 42391,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636794,
+          "name": "aide-grammar-html-snapshot-darwin-arm64.tar.gz",
+          "size": 9307,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636795,
+          "name": "aide-grammar-hcl-snapshot-linux-arm64.tar.gz",
+          "size": 23066,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636796,
+          "name": "aide-grammar-groovy-snapshot-darwin-arm64.tar.gz",
+          "size": 110543,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636797,
+          "name": "aide-grammar-kotlin-snapshot-windows-arm64.tar.gz",
+          "size": 403745,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636798,
+          "name": "aide-grammar-html-snapshot-darwin-amd64.tar.gz",
+          "size": 9250,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636799,
+          "name": "aide-grammar-haskell-snapshot-linux-amd64.tar.gz",
+          "size": 308914,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636800,
+          "name": "aide-grammar-ocaml-snapshot-windows-arm64.tar.gz",
+          "size": 500215,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636802,
+          "name": "aide-grammar-ocaml-snapshot-linux-arm64.tar.gz",
+          "size": 403473,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636806,
+          "name": "aide-grammar-lua-snapshot-darwin-amd64.tar.gz",
+          "size": 15783,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636807,
+          "name": "aide-grammar-ocaml-snapshot-darwin-amd64.tar.gz",
+          "size": 401330,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636808,
+          "name": "aide-grammar-protobuf-snapshot-darwin-amd64.tar.gz",
+          "size": 16538,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636809,
+          "name": "aide-grammar-lua-snapshot-windows-amd64.tar.gz",
+          "size": 131737,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636810,
+          "name": "aide-grammar-hcl-snapshot-linux-amd64.tar.gz",
+          "size": 23745,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636811,
+          "name": "aide-grammar-kotlin-snapshot-linux-amd64.tar.gz",
+          "size": 308153,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636812,
+          "name": "aide-grammar-php-snapshot-linux-arm64.tar.gz",
+          "size": 114036,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636814,
+          "name": "aide-grammar-lua-snapshot-linux-arm64.tar.gz",
+          "size": 16270,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636815,
+          "name": "aide-grammar-hcl-snapshot-darwin-arm64.tar.gz",
+          "size": 23233,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636816,
+          "name": "aide-grammar-php-snapshot-darwin-amd64.tar.gz",
+          "size": 112823,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636817,
+          "name": "aide-grammar-lua-snapshot-linux-amd64.tar.gz",
+          "size": 16562,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636818,
+          "name": "aide-grammar-ocaml-snapshot-darwin-arm64.tar.gz",
+          "size": 439004,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636820,
+          "name": "aide-grammar-php-snapshot-windows-amd64.tar.gz",
+          "size": 231247,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636821,
+          "name": "aide-grammar-ocaml-snapshot-linux-amd64.tar.gz",
+          "size": 404496,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636823,
+          "name": "aide-grammar-groovy-snapshot-windows-arm64.tar.gz",
+          "size": 202974,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636824,
+          "name": "aide-grammar-groovy-snapshot-windows-amd64.tar.gz",
+          "size": 218541,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636826,
+          "name": "aide-grammar-protobuf-snapshot-darwin-arm64.tar.gz",
+          "size": 17662,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636827,
+          "name": "aide-grammar-php-snapshot-windows-arm64.tar.gz",
+          "size": 212249,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636830,
+          "name": "aide-grammar-protobuf-snapshot-linux-amd64.tar.gz",
+          "size": 16589,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636831,
+          "name": "aide-grammar-solidity-snapshot-windows-amd64.tar.gz",
+          "size": 167965,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636832,
+          "name": "aide-grammar-lua-snapshot-darwin-arm64.tar.gz",
+          "size": 16281,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:14Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636833,
+          "name": "aide-grammar-lua-snapshot-windows-arm64.tar.gz",
+          "size": 114476,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636834,
+          "name": "aide-grammar-toml-snapshot-windows-amd64.tar.gz",
+          "size": 125313,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636838,
+          "name": "aide-grammar-yaml-snapshot-linux-amd64.tar.gz",
+          "size": 37355,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636839,
+          "name": "aide-grammar-sql-snapshot-windows-arm64.tar.gz",
+          "size": 1036806,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636840,
+          "name": "aide-grammar-swift-snapshot-darwin-arm64.tar.gz",
+          "size": 366771,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636841,
+          "name": "aide-grammar-swift-snapshot-darwin-amd64.tar.gz",
+          "size": 346167,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636842,
+          "name": "aide-grammar-yaml-snapshot-linux-arm64.tar.gz",
+          "size": 37589,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636843,
+          "name": "aide-grammar-toml-snapshot-windows-arm64.tar.gz",
+          "size": 108044,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636844,
+          "name": "aide-grammar-solidity-snapshot-linux-arm64.tar.gz",
+          "size": 51410,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636850,
+          "name": "aide-grammar-toml-snapshot-linux-arm64.tar.gz",
+          "size": 9702,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636851,
+          "name": "aide-grammar-yaml-snapshot-darwin-arm64.tar.gz",
+          "size": 38592,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636852,
+          "name": "aide-grammar-sql-snapshot-windows-amd64.tar.gz",
+          "size": 1056553,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636853,
+          "name": "aide-grammar-yaml-snapshot-darwin-amd64.tar.gz",
+          "size": 37140,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636854,
+          "name": "aide-grammar-php-snapshot-linux-amd64.tar.gz",
+          "size": 116169,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636855,
+          "name": "aide-loom-linux-arm64",
+          "size": 32243872,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:02Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636856,
+          "name": "aide-grammar-yaml-snapshot-windows-arm64.tar.gz",
+          "size": 135329,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636857,
+          "name": "aide-loom-darwin-amd64",
+          "size": 35049712,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636858,
+          "name": "aide-grammar-ruby-snapshot-windows-amd64.tar.gz",
+          "size": 290176,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636859,
+          "name": "aide-grammar-toml-snapshot-darwin-amd64.tar.gz",
+          "size": 9456,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636860,
+          "name": "aide-grammar-ruby-snapshot-darwin-amd64.tar.gz",
+          "size": 172750,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636861,
+          "name": "aide-linux-arm64",
+          "size": 86763312,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:42Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636862,
+          "name": "aide-grammar-solidity-snapshot-darwin-arm64.tar.gz",
+          "size": 53738,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636863,
+          "name": "aide-grammar-r-snapshot-linux-arm64.tar.gz",
+          "size": 51387,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636864,
+          "name": "aide-grammar-swift-snapshot-windows-amd64.tar.gz",
+          "size": 464891,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636865,
+          "name": "aide-grammar-swift-snapshot-windows-arm64.tar.gz",
+          "size": 439467,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636866,
+          "name": "aide-linux-amd64",
+          "size": 93284176,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:44Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636868,
+          "name": "aide-grammar-sql-snapshot-linux-arm64.tar.gz",
+          "size": 940305,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636870,
+          "name": "aide-grammar-sql-snapshot-linux-amd64.tar.gz",
+          "size": 942973,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636871,
+          "name": "aide-grammar-swift-snapshot-linux-amd64.tar.gz",
+          "size": 346224,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636872,
+          "name": "aide-grammar-r-snapshot-darwin-amd64.tar.gz",
+          "size": 50684,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636873,
+          "name": "aide-grammar-yaml-snapshot-windows-amd64.tar.gz",
+          "size": 151866,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636874,
+          "name": "aide-loom-linux-amd64",
+          "size": 34386080,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:04Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636876,
+          "name": "aide-grammar-protobuf-snapshot-linux-arm64.tar.gz",
+          "size": 16916,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636877,
+          "name": "aide-web-linux-amd64",
+          "size": 62656208,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:31Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636879,
+          "name": "aide-grammar-scala-snapshot-linux-arm64.tar.gz",
+          "size": 526715,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636881,
+          "name": "aide-grammar-ruby-snapshot-darwin-arm64.tar.gz",
+          "size": 190364,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636882,
+          "name": "aide-grammar-protobuf-snapshot-windows-amd64.tar.gz",
+          "size": 132144,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636883,
+          "name": "aide-grammar-r-snapshot-linux-amd64.tar.gz",
+          "size": 51856,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636884,
+          "name": "aide-grammar-r-snapshot-windows-amd64.tar.gz",
+          "size": 166296,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636887,
+          "name": "aide-grammar-protobuf-snapshot-windows-arm64.tar.gz",
+          "size": 115706,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636889,
+          "name": "aide-grammar-toml-snapshot-darwin-arm64.tar.gz",
+          "size": 9728,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636890,
+          "name": "aide-grammar-solidity-snapshot-darwin-amd64.tar.gz",
+          "size": 50603,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636891,
+          "name": "aide-grammar-sql-snapshot-darwin-amd64.tar.gz",
+          "size": 939433,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:18Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636892,
+          "name": "aide-grammar-r-snapshot-darwin-arm64.tar.gz",
+          "size": 56417,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636893,
+          "name": "aide-grammar-ruby-snapshot-windows-arm64.tar.gz",
+          "size": 272438,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636894,
+          "name": "aide-grammar-swift-snapshot-linux-arm64.tar.gz",
+          "size": 342366,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636896,
+          "name": "aide-grammar-scala-snapshot-linux-amd64.tar.gz",
+          "size": 524971,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636898,
+          "name": "aide-loom-darwin-arm64",
+          "size": 33008930,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:02Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636900,
+          "name": "aide-grammar-r-snapshot-windows-arm64.tar.gz",
+          "size": 149441,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636904,
+          "name": "aide-grammar-ruby-snapshot-linux-amd64.tar.gz",
+          "size": 174264,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 4,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636911,
+          "name": "aide-grammar-toml-snapshot-linux-amd64.tar.gz",
+          "size": 9838,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636912,
+          "name": "aide-grammar-solidity-snapshot-linux-amd64.tar.gz",
+          "size": 53039,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636913,
+          "name": "aide-grammar-solidity-snapshot-windows-arm64.tar.gz",
+          "size": 149364,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636914,
+          "name": "aide-grammar-scala-snapshot-windows-arm64.tar.gz",
+          "size": 621302,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636915,
+          "name": "aide-grammar-scala-snapshot-darwin-amd64.tar.gz",
+          "size": 523683,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636917,
+          "name": "aide-grammar-php-snapshot-darwin-arm64.tar.gz",
+          "size": 120358,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636918,
+          "name": "aide-grammar-scala-snapshot-windows-amd64.tar.gz",
+          "size": 638190,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636919,
+          "name": "aide-grammar-ruby-snapshot-linux-arm64.tar.gz",
+          "size": 174497,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636927,
+          "name": "aide-grammar-scala-snapshot-darwin-arm64.tar.gz",
+          "size": 560241,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:17Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636942,
+          "name": "aide-grammar-sql-snapshot-darwin-arm64.tar.gz",
+          "size": 1041259,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:19Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636945,
+          "name": "aide-windows-amd64.exe",
+          "size": 85271552,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:42Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636947,
+          "name": "aide-loom-windows-amd64.exe",
+          "size": 35025408,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636948,
+          "name": "aide-web-darwin-arm64",
+          "size": 52805938,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T12:00:27Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636950,
+          "name": "jmylchreest-aide-plugin-0.3.1-dev.23+3979c770.tgz",
+          "size": 265971,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:14Z",
+          "updated_at": "2026-12-21T11:59:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636951,
+          "name": "aide-web-darwin-amd64",
+          "size": 55595592,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T12:00:30Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636954,
+          "name": "aide-web-windows-arm64.exe",
+          "size": 52961280,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T12:00:27Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636959,
+          "name": "checksums.txt",
+          "size": 18764,
+          "content_type": "text/plain",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T11:59:15Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915636985,
+          "name": "aide-web-linux-arm64",
+          "size": 59547048,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T12:00:33Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915637001,
+          "name": "aide-windows-arm64.exe",
+          "size": 77864960,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T12:00:38Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915637034,
+          "name": "aide-web-windows-amd64.exe",
+          "size": 56742400,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:15Z",
+          "updated_at": "2026-12-21T12:00:28Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 915637047,
+          "name": "aide-loom-windows-arm64.exe",
+          "size": 32335872,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T11:59:16Z",
+          "updated_at": "2026-12-21T12:00:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 491469809,
+      "tag_name": "v0.4.0",
+      "name": "aide v0.4.0",
+      "published_at": "2026-12-21T16:02:52Z",
+      "created_at": "2026-12-21T14:49:32Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 916657113,
+          "name": "aide-grammar-bash-v0.4.0-darwin-arm64.tar.gz",
+          "size": 196393,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657114,
+          "name": "aide-grammar-csharp-v0.4.0-linux-arm64.tar.gz",
+          "size": 349167,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657115,
+          "name": "aide-grammar-dart-v0.4.0-windows-arm64.tar.gz",
+          "size": 224843,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657117,
+          "name": "aide-grammar-css-v0.4.0-darwin-amd64.tar.gz",
+          "size": 23791,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657118,
+          "name": "aide-grammar-bash-v0.4.0-darwin-amd64.tar.gz",
+          "size": 187600,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657119,
+          "name": "aide-grammar-bash-v0.4.0-linux-amd64.tar.gz",
+          "size": 186572,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 4,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657121,
+          "name": "aide-grammar-clojure-v0.4.0-darwin-amd64.tar.gz",
+          "size": 24889,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657123,
+          "name": "aide-grammar-bash-v0.4.0-windows-arm64.tar.gz",
+          "size": 283564,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657125,
+          "name": "aide-grammar-csharp-v0.4.0-darwin-amd64.tar.gz",
+          "size": 347539,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657126,
+          "name": "aide-grammar-elixir-v0.4.0-windows-arm64.tar.gz",
+          "size": 254254,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657127,
+          "name": "aide-grammar-css-v0.4.0-linux-arm64.tar.gz",
+          "size": 23743,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657128,
+          "name": "aide-grammar-dart-v0.4.0-darwin-arm64.tar.gz",
+          "size": 134523,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657129,
+          "name": "aide-grammar-csharp-v0.4.0-windows-amd64.tar.gz",
+          "size": 464511,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657130,
+          "name": "aide-grammar-clojure-v0.4.0-linux-amd64.tar.gz",
+          "size": 24932,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657131,
+          "name": "aide-grammar-elm-v0.4.0-darwin-arm64.tar.gz",
+          "size": 43863,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657132,
+          "name": "aide-grammar-elixir-v0.4.0-darwin-amd64.tar.gz",
+          "size": 152583,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657133,
+          "name": "aide-grammar-css-v0.4.0-darwin-arm64.tar.gz",
+          "size": 24892,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657134,
+          "name": "aide-grammar-dart-v0.4.0-linux-amd64.tar.gz",
+          "size": 129928,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657135,
+          "name": "aide-grammar-clojure-v0.4.0-darwin-arm64.tar.gz",
+          "size": 26133,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657136,
+          "name": "aide-grammar-css-v0.4.0-linux-amd64.tar.gz",
+          "size": 23689,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 3,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657138,
+          "name": "aide-grammar-dart-v0.4.0-windows-amd64.tar.gz",
+          "size": 243763,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657139,
+          "name": "aide-grammar-css-v0.4.0-windows-amd64.tar.gz",
+          "size": 139036,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657140,
+          "name": "aide-grammar-bash-v0.4.0-linux-arm64.tar.gz",
+          "size": 185889,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657141,
+          "name": "aide-grammar-csharp-v0.4.0-windows-arm64.tar.gz",
+          "size": 446810,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657142,
+          "name": "aide-darwin-amd64",
+          "size": 83788672,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:46Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657143,
+          "name": "aide-grammar-elm-v0.4.0-linux-amd64.tar.gz",
+          "size": 44711,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657144,
+          "name": "aide-grammar-elixir-v0.4.0-linux-arm64.tar.gz",
+          "size": 154858,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657147,
+          "name": "aide-grammar-csharp-v0.4.0-darwin-arm64.tar.gz",
+          "size": 390325,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657148,
+          "name": "aide-grammar-bash-v0.4.0-windows-amd64.tar.gz",
+          "size": 302817,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657149,
+          "name": "aide-grammar-clojure-v0.4.0-windows-arm64.tar.gz",
+          "size": 123260,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657150,
+          "name": "aide-grammar-dart-v0.4.0-linux-arm64.tar.gz",
+          "size": 127938,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657151,
+          "name": "aide-grammar-elm-v0.4.0-linux-arm64.tar.gz",
+          "size": 43026,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657153,
+          "name": "aide-grammar-clojure-v0.4.0-linux-arm64.tar.gz",
+          "size": 24532,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657154,
+          "name": "aide-grammar-clojure-v0.4.0-windows-amd64.tar.gz",
+          "size": 140690,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657156,
+          "name": "aide-grammar-csharp-v0.4.0-linux-amd64.tar.gz",
+          "size": 347817,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657157,
+          "name": "aide-grammar-erlang-v0.4.0-linux-arm64.tar.gz",
+          "size": 50757,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657159,
+          "name": "aide-darwin-arm64",
+          "size": 77774562,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:47Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657163,
+          "name": "aide-grammar-erlang-v0.4.0-windows-amd64.tar.gz",
+          "size": 165550,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657164,
+          "name": "aide-grammar-elm-v0.4.0-windows-arm64.tar.gz",
+          "size": 140697,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657167,
+          "name": "aide-grammar-elixir-v0.4.0-linux-amd64.tar.gz",
+          "size": 154888,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657168,
+          "name": "aide-grammar-html-v0.4.0-linux-amd64.tar.gz",
+          "size": 9325,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657171,
+          "name": "aide-grammar-groovy-v0.4.0-darwin-amd64.tar.gz",
+          "size": 101701,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657173,
+          "name": "aide-grammar-erlang-v0.4.0-linux-amd64.tar.gz",
+          "size": 50353,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657174,
+          "name": "aide-grammar-elixir-v0.4.0-darwin-arm64.tar.gz",
+          "size": 163526,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657177,
+          "name": "aide-grammar-hcl-v0.4.0-windows-amd64.tar.gz",
+          "size": 139016,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657180,
+          "name": "aide-grammar-erlang-v0.4.0-windows-arm64.tar.gz",
+          "size": 148612,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657182,
+          "name": "aide-grammar-groovy-v0.4.0-linux-arm64.tar.gz",
+          "size": 103429,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657183,
+          "name": "aide-grammar-elixir-v0.4.0-windows-amd64.tar.gz",
+          "size": 271669,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657184,
+          "name": "aide-grammar-html-v0.4.0-linux-arm64.tar.gz",
+          "size": 9038,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657185,
+          "name": "aide-grammar-haskell-v0.4.0-linux-amd64.tar.gz",
+          "size": 308920,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657186,
+          "name": "aide-grammar-elm-v0.4.0-windows-amd64.tar.gz",
+          "size": 159367,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657187,
+          "name": "aide-grammar-groovy-v0.4.0-windows-amd64.tar.gz",
+          "size": 218541,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657190,
+          "name": "aide-grammar-elm-v0.4.0-darwin-amd64.tar.gz",
+          "size": 42389,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657192,
+          "name": "aide-grammar-groovy-v0.4.0-linux-amd64.tar.gz",
+          "size": 104172,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657194,
+          "name": "aide-grammar-hcl-v0.4.0-darwin-arm64.tar.gz",
+          "size": 23232,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657195,
+          "name": "aide-grammar-kotlin-v0.4.0-darwin-amd64.tar.gz",
+          "size": 308113,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657196,
+          "name": "aide-grammar-groovy-v0.4.0-windows-arm64.tar.gz",
+          "size": 202974,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657197,
+          "name": "aide-grammar-lua-v0.4.0-darwin-amd64.tar.gz",
+          "size": 15785,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657198,
+          "name": "aide-grammar-kotlin-v0.4.0-linux-arm64.tar.gz",
+          "size": 306519,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657199,
+          "name": "aide-grammar-html-v0.4.0-windows-arm64.tar.gz",
+          "size": 107457,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657200,
+          "name": "aide-grammar-ruby-v0.4.0-darwin-amd64.tar.gz",
+          "size": 172754,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657201,
+          "name": "aide-grammar-html-v0.4.0-darwin-arm64.tar.gz",
+          "size": 9311,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657202,
+          "name": "aide-grammar-haskell-v0.4.0-darwin-amd64.tar.gz",
+          "size": 304765,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657203,
+          "name": "aide-grammar-html-v0.4.0-darwin-amd64.tar.gz",
+          "size": 9251,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657204,
+          "name": "aide-grammar-kotlin-v0.4.0-darwin-arm64.tar.gz",
+          "size": 332313,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657206,
+          "name": "aide-grammar-protobuf-v0.4.0-linux-arm64.tar.gz",
+          "size": 16921,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657207,
+          "name": "aide-grammar-toml-v0.4.0-darwin-arm64.tar.gz",
+          "size": 9727,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657208,
+          "name": "aide-grammar-toml-v0.4.0-linux-amd64.tar.gz",
+          "size": 9839,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 3,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657209,
+          "name": "aide-grammar-css-v0.4.0-windows-arm64.tar.gz",
+          "size": 121933,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657210,
+          "name": "aide-grammar-ruby-v0.4.0-windows-amd64.tar.gz",
+          "size": 290177,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657211,
+          "name": "aide-grammar-r-v0.4.0-windows-amd64.tar.gz",
+          "size": 166296,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657213,
+          "name": "aide-grammar-toml-v0.4.0-darwin-amd64.tar.gz",
+          "size": 9460,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657215,
+          "name": "aide-grammar-sql-v0.4.0-windows-arm64.tar.gz",
+          "size": 1036809,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657216,
+          "name": "aide-grammar-swift-v0.4.0-darwin-amd64.tar.gz",
+          "size": 346175,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657218,
+          "name": "aide-loom-linux-arm64",
+          "size": 32243872,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:10Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657219,
+          "name": "aide-grammar-swift-v0.4.0-windows-arm64.tar.gz",
+          "size": 439470,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657220,
+          "name": "aide-grammar-r-v0.4.0-darwin-amd64.tar.gz",
+          "size": 50688,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657221,
+          "name": "aide-grammar-protobuf-v0.4.0-darwin-amd64.tar.gz",
+          "size": 16539,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657223,
+          "name": "aide-grammar-sql-v0.4.0-linux-amd64.tar.gz",
+          "size": 942978,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657224,
+          "name": "aide-grammar-scala-v0.4.0-darwin-amd64.tar.gz",
+          "size": 523688,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657225,
+          "name": "aide-grammar-r-v0.4.0-linux-arm64.tar.gz",
+          "size": 51390,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657226,
+          "name": "aide-grammar-swift-v0.4.0-linux-arm64.tar.gz",
+          "size": 342368,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657227,
+          "name": "aide-grammar-r-v0.4.0-darwin-arm64.tar.gz",
+          "size": 56417,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657228,
+          "name": "aide-grammar-swift-v0.4.0-linux-amd64.tar.gz",
+          "size": 346223,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657229,
+          "name": "aide-grammar-html-v0.4.0-windows-amd64.tar.gz",
+          "size": 124575,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:26Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657230,
+          "name": "aide-grammar-dart-v0.4.0-darwin-amd64.tar.gz",
+          "size": 125984,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657231,
+          "name": "aide-linux-arm64",
+          "size": 86841024,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:48Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657232,
+          "name": "aide-grammar-swift-v0.4.0-windows-amd64.tar.gz",
+          "size": 464893,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657237,
+          "name": "aide-grammar-swift-v0.4.0-darwin-arm64.tar.gz",
+          "size": 366771,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657238,
+          "name": "aide-loom-linux-amd64",
+          "size": 34386080,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657241,
+          "name": "aide-grammar-protobuf-v0.4.0-windows-arm64.tar.gz",
+          "size": 115704,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657249,
+          "name": "aide-grammar-ocaml-v0.4.0-darwin-amd64.tar.gz",
+          "size": 401327,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657252,
+          "name": "aide-grammar-php-v0.4.0-windows-arm64.tar.gz",
+          "size": 212258,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657253,
+          "name": "aide-grammar-erlang-v0.4.0-darwin-arm64.tar.gz",
+          "size": 53345,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657257,
+          "name": "aide-grammar-sql-v0.4.0-windows-amd64.tar.gz",
+          "size": 1056552,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657260,
+          "name": "aide-grammar-erlang-v0.4.0-darwin-amd64.tar.gz",
+          "size": 49930,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657264,
+          "name": "aide-grammar-ruby-v0.4.0-darwin-arm64.tar.gz",
+          "size": 190365,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657286,
+          "name": "aide-grammar-protobuf-v0.4.0-darwin-arm64.tar.gz",
+          "size": 17661,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657292,
+          "name": "aide-grammar-ruby-v0.4.0-windows-arm64.tar.gz",
+          "size": 272435,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657297,
+          "name": "aide-grammar-protobuf-v0.4.0-linux-amd64.tar.gz",
+          "size": 16589,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657299,
+          "name": "aide-grammar-haskell-v0.4.0-windows-amd64.tar.gz",
+          "size": 422479,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657304,
+          "name": "aide-grammar-haskell-v0.4.0-windows-arm64.tar.gz",
+          "size": 404885,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657305,
+          "name": "aide-grammar-protobuf-v0.4.0-windows-amd64.tar.gz",
+          "size": 132147,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657308,
+          "name": "aide-grammar-haskell-v0.4.0-darwin-arm64.tar.gz",
+          "size": 332918,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657309,
+          "name": "aide-grammar-r-v0.4.0-linux-amd64.tar.gz",
+          "size": 51858,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657314,
+          "name": "aide-grammar-scala-v0.4.0-linux-amd64.tar.gz",
+          "size": 524962,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657315,
+          "name": "aide-grammar-solidity-v0.4.0-darwin-amd64.tar.gz",
+          "size": 50607,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657327,
+          "name": "aide-loom-darwin-arm64",
+          "size": 33008930,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:26Z",
+          "updated_at": "2026-12-21T16:02:14Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657337,
+          "name": "aide-grammar-lua-v0.4.0-darwin-arm64.tar.gz",
+          "size": 16286,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657340,
+          "name": "aide-grammar-ocaml-v0.4.0-linux-amd64.tar.gz",
+          "size": 404494,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657343,
+          "name": "aide-grammar-scala-v0.4.0-windows-arm64.tar.gz",
+          "size": 621302,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657344,
+          "name": "aide-web-darwin-amd64",
+          "size": 55607920,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:02:52Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657346,
+          "name": "aide-grammar-php-v0.4.0-darwin-amd64.tar.gz",
+          "size": 112825,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657349,
+          "name": "aide-grammar-ocaml-v0.4.0-darwin-arm64.tar.gz",
+          "size": 439000,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657351,
+          "name": "aide-grammar-ruby-v0.4.0-linux-arm64.tar.gz",
+          "size": 174496,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657352,
+          "name": "aide-grammar-hcl-v0.4.0-darwin-amd64.tar.gz",
+          "size": 22872,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657353,
+          "name": "aide-grammar-hcl-v0.4.0-linux-amd64.tar.gz",
+          "size": 23746,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657354,
+          "name": "aide-grammar-ocaml-v0.4.0-windows-amd64.tar.gz",
+          "size": 521001,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657356,
+          "name": "aide-grammar-groovy-v0.4.0-darwin-arm64.tar.gz",
+          "size": 110543,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657357,
+          "name": "aide-grammar-haskell-v0.4.0-linux-arm64.tar.gz",
+          "size": 308326,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657361,
+          "name": "aide-grammar-scala-v0.4.0-darwin-arm64.tar.gz",
+          "size": 560245,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657362,
+          "name": "aide-grammar-lua-v0.4.0-windows-arm64.tar.gz",
+          "size": 114475,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657363,
+          "name": "aide-grammar-kotlin-v0.4.0-windows-amd64.tar.gz",
+          "size": 422969,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657369,
+          "name": "aide-grammar-hcl-v0.4.0-linux-arm64.tar.gz",
+          "size": 23063,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657372,
+          "name": "aide-grammar-php-v0.4.0-linux-amd64.tar.gz",
+          "size": 116169,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657374,
+          "name": "aide-grammar-php-v0.4.0-darwin-arm64.tar.gz",
+          "size": 120359,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657376,
+          "name": "aide-grammar-lua-v0.4.0-linux-amd64.tar.gz",
+          "size": 16563,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 4,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657377,
+          "name": "aide-grammar-ocaml-v0.4.0-linux-arm64.tar.gz",
+          "size": 403474,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657379,
+          "name": "aide-grammar-solidity-v0.4.0-darwin-arm64.tar.gz",
+          "size": 53738,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657380,
+          "name": "aide-grammar-php-v0.4.0-linux-arm64.tar.gz",
+          "size": 114034,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657383,
+          "name": "aide-web-linux-amd64",
+          "size": 62673416,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:02:37Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657384,
+          "name": "aide-loom-windows-arm64.exe",
+          "size": 32335872,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:02:13Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657385,
+          "name": "aide-grammar-ruby-v0.4.0-linux-amd64.tar.gz",
+          "size": 174265,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 3,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657386,
+          "name": "aide-grammar-toml-v0.4.0-linux-arm64.tar.gz",
+          "size": 9701,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657389,
+          "name": "aide-grammar-php-v0.4.0-windows-amd64.tar.gz",
+          "size": 231245,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657390,
+          "name": "aide-grammar-r-v0.4.0-windows-arm64.tar.gz",
+          "size": 149441,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657392,
+          "name": "aide-loom-windows-amd64.exe",
+          "size": 35025408,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:02:19Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657393,
+          "name": "aide-grammar-scala-v0.4.0-linux-arm64.tar.gz",
+          "size": 526724,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657394,
+          "name": "aide-grammar-lua-v0.4.0-linux-arm64.tar.gz",
+          "size": 16270,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:27Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657397,
+          "name": "aide-grammar-sql-v0.4.0-linux-arm64.tar.gz",
+          "size": 940298,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657398,
+          "name": "aide-grammar-hcl-v0.4.0-windows-arm64.tar.gz",
+          "size": 121138,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657401,
+          "name": "aide-grammar-kotlin-v0.4.0-linux-amd64.tar.gz",
+          "size": 308157,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657405,
+          "name": "aide-grammar-ocaml-v0.4.0-windows-arm64.tar.gz",
+          "size": 500213,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657417,
+          "name": "aide-grammar-scala-v0.4.0-windows-amd64.tar.gz",
+          "size": 638186,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657420,
+          "name": "aide-grammar-kotlin-v0.4.0-windows-arm64.tar.gz",
+          "size": 403749,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657432,
+          "name": "aide-grammar-lua-v0.4.0-windows-amd64.tar.gz",
+          "size": 131732,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:27Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657496,
+          "name": "aide-grammar-yaml-v0.4.0-darwin-arm64.tar.gz",
+          "size": 38590,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657500,
+          "name": "aide-grammar-toml-v0.4.0-windows-amd64.tar.gz",
+          "size": 125318,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:28Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657505,
+          "name": "aide-web-windows-arm64.exe",
+          "size": 52975616,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:02:46Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657506,
+          "name": "aide-linux-amd64",
+          "size": 93368448,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:02:48Z",
+          "download_count": 3,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657507,
+          "name": "aide-grammar-sql-v0.4.0-darwin-arm64.tar.gz",
+          "size": 1041259,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657508,
+          "name": "aide-web-windows-amd64.exe",
+          "size": 56756736,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:02:36Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657525,
+          "name": "aide-grammar-solidity-v0.4.0-windows-arm64.tar.gz",
+          "size": 149364,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657540,
+          "name": "aide-grammar-solidity-v0.4.0-linux-amd64.tar.gz",
+          "size": 53041,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657543,
+          "name": "aide-grammar-sql-v0.4.0-darwin-amd64.tar.gz",
+          "size": 939438,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657545,
+          "name": "aide-grammar-solidity-v0.4.0-windows-amd64.tar.gz",
+          "size": 167966,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657546,
+          "name": "aide-windows-amd64.exe",
+          "size": 85347840,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:02:49Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657548,
+          "name": "aide-grammar-solidity-v0.4.0-linux-arm64.tar.gz",
+          "size": 51409,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:28Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657574,
+          "name": "aide-grammar-yaml-v0.4.0-linux-arm64.tar.gz",
+          "size": 37584,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657603,
+          "name": "aide-grammar-yaml-v0.4.0-windows-amd64.tar.gz",
+          "size": 151867,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657607,
+          "name": "aide-grammar-toml-v0.4.0-windows-arm64.tar.gz",
+          "size": 108046,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:29Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657608,
+          "name": "aide-web-darwin-arm64",
+          "size": 52822482,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:02:41Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657624,
+          "name": "aide-grammar-yaml-v0.4.0-windows-arm64.tar.gz",
+          "size": 135330,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657628,
+          "name": "aide-web-linux-arm64",
+          "size": 59563456,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:02:36Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657629,
+          "name": "checksums.txt",
+          "size": 18448,
+          "content_type": "text/plain",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 4,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657632,
+          "name": "aide-loom-darwin-amd64",
+          "size": 35049712,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:02:18Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657634,
+          "name": "aide-grammar-yaml-v0.4.0-linux-amd64.tar.gz",
+          "size": 37354,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 3,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657637,
+          "name": "jmylchreest-aide-plugin-0.4.0.tgz",
+          "size": 266790,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657638,
+          "name": "aide-windows-arm64.exe",
+          "size": 77934592,
+          "content_type": "application/x-msdos-program",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:02:46Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
+          "status": "active"
+        },
+        {
+          "id": 916657639,
+          "name": "aide-grammar-yaml-v0.4.0-darwin-amd64.tar.gz",
+          "size": 37143,
+          "content_type": "application/gzip",
+          "created_at": "2026-12-21T16:01:29Z",
+          "updated_at": "2026-12-21T16:01:30Z",
+          "download_count": 2,
+          "first_seen": "2026-12-21T20:27:19Z",
           "status": "active"
         }
       ]
