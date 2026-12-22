@@ -3,12 +3,12 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.4.0`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 39 / 4.2k](https://github.com/jmylchreest/aide/releases) · [issues: 8](https://github.com/jmylchreest/aide/issues) · [PRs: 3](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.4.0`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 40 / 4.2k](https://github.com/jmylchreest/aide/releases) · [issues: 8](https://github.com/jmylchreest/aide/issues) · [PRs: 3](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★57, Rust)<br>
-  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 93 / 2.7k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 96 / 2.7k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -31,12 +31,12 @@
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
 - **[histui](https://github.com/jmylchreest/histui)** (★24, Go)<br>
-  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 889 / 2.3k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 8](https://github.com/jmylchreest/histui/pulls)</sub>
+  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 903 / 2.3k](https://github.com/jmylchreest/histui/releases) · [issues: 2](https://github.com/jmylchreest/histui/issues) · [PRs: 8](https://github.com/jmylchreest/histui/pulls)</sub>
 
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 3.1k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 2](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 3.2k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 2](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -73,20 +73,20 @@
 
 ### Recently Active
 
-- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 271 / 271](https://github.com/jmylchreest/lobslaw/releases) · [issues: 55](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 15](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+- **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
+  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 12 / 35](https://github.com/jmylchreest/recursh/releases) · [issues: 1](https://github.com/jmylchreest/recursh/issues) · [PRs: 1](https://github.com/jmylchreest/recursh/pulls)</sub>
 
-  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
+  Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
 
 - **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
-  <sub>[release: `v0.0.7`](https://github.com/jmylchreest/indicis/releases/latest) · [issues: 0](https://github.com/jmylchreest/indicis/issues) · [PRs: 1](https://github.com/jmylchreest/indicis/pulls)</sub>
+  <sub>[release: `v0.0.9`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 4 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 1](https://github.com/jmylchreest/indicis/issues) · [PRs: 1](https://github.com/jmylchreest/indicis/pulls)</sub>
 
   Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
 
-- **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 11 / 34](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
+- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 297 / 297](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
-  Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
+  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
 - **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
   <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 0](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>

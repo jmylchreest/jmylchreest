@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "indicis",
     "schema_version": 3,
-    "last_updated": "2026-12-21T20:27:19Z",
+    "last_updated": "2026-12-22T17:13:08Z",
     "repo_status": "active",
-    "releases": 2,
+    "releases": 3,
     "removed_releases": 0,
-    "active_assets": 0,
+    "active_assets": 4,
     "removed_assets": 0,
-    "total_downloads": 0
+    "total_downloads": 4
   },
   "releases": [
     {
@@ -33,6 +33,62 @@
       "draft": false,
       "status": "active",
       "assets": []
+    },
+    {
+      "id": 492970982,
+      "tag_name": "v0.0.9",
+      "name": "Indicis 0.0.9",
+      "published_at": "2026-12-22T14:22:04Z",
+      "created_at": "2026-12-22T14:17:08Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 922039390,
+          "name": "release-comparison.json",
+          "size": 26812,
+          "content_type": "application/json",
+          "created_at": "2026-12-22T14:22:03Z",
+          "updated_at": "2026-12-22T14:22:03Z",
+          "download_count": 1,
+          "first_seen": "2026-12-22T17:13:08Z",
+          "status": "active"
+        },
+        {
+          "id": 922039391,
+          "name": "release-comparison.md",
+          "size": 5464,
+          "content_type": "text/markdown; charset=utf-8",
+          "created_at": "2026-12-22T14:22:03Z",
+          "updated_at": "2026-12-22T14:22:03Z",
+          "download_count": 1,
+          "first_seen": "2026-12-22T17:13:08Z",
+          "status": "active"
+        },
+        {
+          "id": 922039392,
+          "name": "engine-matrix.json",
+          "size": 179513,
+          "content_type": "application/json",
+          "created_at": "2026-12-22T14:22:03Z",
+          "updated_at": "2026-12-22T14:22:03Z",
+          "download_count": 1,
+          "first_seen": "2026-12-22T17:13:08Z",
+          "status": "active"
+        },
+        {
+          "id": 922039393,
+          "name": "engine-matrix.md",
+          "size": 9371,
+          "content_type": "text/markdown; charset=utf-8",
+          "created_at": "2026-12-22T14:22:03Z",
+          "updated_at": "2026-12-22T14:22:03Z",
+          "download_count": 1,
+          "first_seen": "2026-12-22T17:13:08Z",
+          "status": "active"
+        }
+      ]
     }
   ]
 }
