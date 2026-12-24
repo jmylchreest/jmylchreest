@@ -3,7 +3,7 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.4.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 25 / 4.4k](https://github.com/jmylchreest/aide/releases) · [issues: 4](https://github.com/jmylchreest/aide/issues) · [PRs: 0](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.4.2`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 28 / 4.4k](https://github.com/jmylchreest/aide/releases) · [issues: 4](https://github.com/jmylchreest/aide/issues) · [PRs: 0](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode and Codex.
 
@@ -74,19 +74,19 @@
 ### Recently Active
 
 - **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
-  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 6](https://github.com/jmylchreest/indicis/issues) · [PRs: 3](https://github.com/jmylchreest/indicis/pulls)</sub>
+  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 6](https://github.com/jmylchreest/indicis/issues) · [PRs: 2](https://github.com/jmylchreest/indicis/pulls)</sub>
 
   Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
 
-- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 56](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 14](https://github.com/jmylchreest/lobslaw/pulls)</sub>
-
-  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
-
 - **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.4`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 12 / 48](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
+  <sub>[release: `v0.0.4`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 12 / 48](https://github.com/jmylchreest/recursh/releases) · [issues: 4](https://github.com/jmylchreest/recursh/issues) · [PRs: 1](https://github.com/jmylchreest/recursh/pulls)</sub>
 
   Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
+
+- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+
+  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
 - **[obs-wow-companion](https://github.com/jmylchreest/obs-wow-companion)** (Rust)<br>
   <sub>[downloads: 0 / 4](https://github.com/jmylchreest/obs-wow-companion/releases) · [issues: 0](https://github.com/jmylchreest/obs-wow-companion/issues) · [PRs: 0](https://github.com/jmylchreest/obs-wow-companion/pulls)</sub>
