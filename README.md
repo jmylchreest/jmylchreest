@@ -74,7 +74,7 @@
 ### Recently Active
 
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 52](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 13](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 52](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 15](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
