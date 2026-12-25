@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 4.1k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 2](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.2`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 4.1k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 1](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -51,7 +51,7 @@
   XEmbed → StatusNotifierItem tray bridge for Wayland: shows legacy X11 & Wine/Proton system-tray icons (Battle.net, etc.) in waybar and other SNI hosts on niri, Hyprland and sway.
 
 - **[keylightd](https://github.com/jmylchreest/keylightd)** (★14, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 68 / 2.3k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 4](https://github.com/jmylchreest/keylightd/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 69 / 2.3k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 4](https://github.com/jmylchreest/keylightd/pulls)</sub>
 
   A go based daemon to group and manage key lights, provides a client library, a RESTful API, a CLI and a gnome-extension.
 
@@ -73,15 +73,20 @@
 
 ### Recently Active
 
-- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 51](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 15](https://github.com/jmylchreest/lobslaw/pulls)</sub>
-
-  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
-
 - **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
-  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 7](https://github.com/jmylchreest/indicis/issues) · [PRs: 4](https://github.com/jmylchreest/indicis/pulls)</sub>
+  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 6](https://github.com/jmylchreest/indicis/issues) · [PRs: 2](https://github.com/jmylchreest/indicis/pulls)</sub>
 
   Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
+
+- **[indicis-go](https://github.com/jmylchreest/indicis-go)** (Go)<br>
+  <sub>[issues: 0](https://github.com/jmylchreest/indicis-go/issues) · [PRs: 0](https://github.com/jmylchreest/indicis-go/pulls)</sub>
+
+  Pre-built platform native libraries for github.com/jmylchreest/indicis/go
+
+- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+
+  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
 - **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
   <sub>[release: `v0.0.5`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 5 / 53](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
