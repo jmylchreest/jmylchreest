@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "awob",
     "schema_version": 3,
-    "last_updated": "2026-12-26T15:53:36Z",
+    "last_updated": "2026-12-26T20:26:28Z",
     "repo_status": "active",
-    "releases": 12,
+    "releases": 13,
     "removed_releases": 0,
-    "active_assets": 121,
+    "active_assets": 132,
     "removed_assets": 0,
-    "total_downloads": 510
+    "total_downloads": 565
   },
   "releases": [
     {
@@ -1393,7 +1393,7 @@
           "content_type": "application/gzip",
           "created_at": "2026-12-10T20:37:04Z",
           "updated_at": "2026-12-10T20:37:04Z",
-          "download_count": 48,
+          "download_count": 59,
           "first_seen": "2026-12-11T07:48:29Z",
           "status": "active"
         },
@@ -1483,6 +1483,139 @@
           "updated_at": "2026-12-10T20:37:04Z",
           "download_count": 2,
           "first_seen": "2026-12-11T07:48:29Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 498715221,
+      "tag_name": "v0.1.11",
+      "name": "v0.1.11",
+      "published_at": "2026-12-26T18:15:16Z",
+      "created_at": "2026-12-26T17:59:23Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 947913820,
+          "name": "awob-0.1.11-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6589169,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 12,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913821,
+          "name": "awob-0.1.11.awob-bin.PKGBUILD",
+          "size": 2164,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:14Z",
+          "download_count": 5,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913823,
+          "name": "awob-0.1.11.awob-git.PKGBUILD",
+          "size": 3241,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:14Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913824,
+          "name": "awob-0.1.11.awob-listener-backlight-bin.PKGBUILD",
+          "size": 874,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:14Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913825,
+          "name": "awob-0.1.11-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 110,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:14Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913851,
+          "name": "awob-0.1.11.awob-listener-keyboard-backlight-bin.PKGBUILD",
+          "size": 937,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913853,
+          "name": "awob-0.1.11.awob-listener-battery-bin.PKGBUILD",
+          "size": 873,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913858,
+          "name": "awob-0.1.11.awob-listener-pipewire-bin.PKGBUILD",
+          "size": 882,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:14Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913865,
+          "name": "awob-0.1.11.awob-listener-power-profile-bin.PKGBUILD",
+          "size": 897,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:15Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913914,
+          "name": "awob-0.1.11.awob-listeners-all.PKGBUILD",
+          "size": 910,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:15Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947913916,
+          "name": "awob-0.1.11.awob-listener-wob-bin.PKGBUILD",
+          "size": 824,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:15:15Z",
+          "updated_at": "2026-12-26T18:15:15Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
           "status": "active"
         }
       ]

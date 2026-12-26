@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "recursh",
     "schema_version": 3,
-    "last_updated": "2026-12-26T15:53:36Z",
+    "last_updated": "2026-12-26T20:26:28Z",
     "repo_status": "active",
-    "releases": 6,
+    "releases": 7,
     "removed_releases": 0,
-    "active_assets": 42,
+    "active_assets": 50,
     "removed_assets": 0,
-    "total_downloads": 106
+    "total_downloads": 137
   },
   "releases": [
     {
@@ -485,7 +485,7 @@
           "content_type": "application/x-xz",
           "created_at": "2026-12-25T23:46:24Z",
           "updated_at": "2026-12-25T23:46:25Z",
-          "download_count": 18,
+          "download_count": 26,
           "first_seen": "2026-12-26T01:44:49Z",
           "status": "active"
         },
@@ -507,7 +507,7 @@
           "content_type": "application/x-xz",
           "created_at": "2026-12-26T00:48:16Z",
           "updated_at": "2026-12-26T00:48:17Z",
-          "download_count": 0,
+          "download_count": 1,
           "first_seen": "2026-12-26T01:44:49Z",
           "status": "active"
         },
@@ -518,7 +518,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-12-26T00:48:16Z",
           "updated_at": "2026-12-26T00:48:16Z",
-          "download_count": 0,
+          "download_count": 1,
           "first_seen": "2026-12-26T01:44:49Z",
           "status": "active"
         },
@@ -529,7 +529,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-12-26T00:48:16Z",
           "updated_at": "2026-12-26T00:48:16Z",
-          "download_count": 0,
+          "download_count": 1,
           "first_seen": "2026-12-26T01:44:49Z",
           "status": "active"
         },
@@ -540,8 +540,108 @@
           "content_type": "application/x-xz",
           "created_at": "2026-12-26T00:48:16Z",
           "updated_at": "2026-12-26T00:48:16Z",
-          "download_count": 0,
+          "download_count": 1,
           "first_seen": "2026-12-26T01:44:49Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 498741739,
+      "tag_name": "v0.0.7",
+      "name": "v0.0.7",
+      "published_at": "2026-12-26T18:46:03Z",
+      "created_at": "2026-12-26T17:39:06Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 948046457,
+          "name": "recursh-cli-x86_64-unknown-linux-gnu.tar.xz.sha256",
+          "size": 110,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:45:57Z",
+          "updated_at": "2026-12-26T18:45:57Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948046459,
+          "name": "recursh-cli-x86_64-unknown-linux-gnu.tar.xz",
+          "size": 2306836,
+          "content_type": "application/x-xz",
+          "created_at": "2026-12-26T18:45:57Z",
+          "updated_at": "2026-12-26T18:46:03Z",
+          "download_count": 5,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051335,
+          "name": "recursh-cli-aarch64-apple-darwin.tar.xz",
+          "size": 1456868,
+          "content_type": "application/x-xz",
+          "created_at": "2026-12-26T18:46:59Z",
+          "updated_at": "2026-12-26T18:47:02Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051337,
+          "name": "recursh-cli-x86_64-apple-darwin.tar.xz.sha256",
+          "size": 105,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:46:59Z",
+          "updated_at": "2026-12-26T18:46:59Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051339,
+          "name": "recursh-cli-aarch64-apple-darwin.tar.xz.sha256",
+          "size": 106,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:46:59Z",
+          "updated_at": "2026-12-26T18:46:59Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051343,
+          "name": "recursh-cli-x86_64-apple-darwin.tar.xz",
+          "size": 1759228,
+          "content_type": "application/x-xz",
+          "created_at": "2026-12-26T18:46:59Z",
+          "updated_at": "2026-12-26T18:47:00Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051433,
+          "name": "recursh-bin.PKGBUILD",
+          "size": 1107,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:47:00Z",
+          "updated_at": "2026-12-26T18:47:01Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 948051434,
+          "name": "recursh-git.PKGBUILD",
+          "size": 1424,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T18:47:00Z",
+          "updated_at": "2026-12-26T18:47:01Z",
+          "download_count": 2,
+          "first_seen": "2026-12-26T20:26:28Z",
           "status": "active"
         }
       ]

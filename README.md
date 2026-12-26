@@ -3,22 +3,22 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.4.3`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 2 / 4.5k](https://github.com/jmylchreest/aide/releases) · [issues: 9](https://github.com/jmylchreest/aide/issues) · [PRs: 6](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.4.3`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 2 / 4.5k](https://github.com/jmylchreest/aide/releases) · [issues: 11](https://github.com/jmylchreest/aide/issues) · [PRs: 8](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode, Codex and Antigravity.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★58, Rust)<br>
-  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 204 / 2.9k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 9](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.5`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 68 / 3k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 9](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
 - **[awob](https://github.com/jmylchreest/awob)** (★5, Rust)<br>
-  <sub>[release: `v0.1.10`](https://github.com/jmylchreest/awob/releases/latest) · [downloads: 66 / 490](https://github.com/jmylchreest/awob/releases) · [issues: 0](https://github.com/jmylchreest/awob/issues) · [PRs: 4](https://github.com/jmylchreest/awob/pulls)</sub>
+  <sub>[release: `v0.1.11`](https://github.com/jmylchreest/awob/releases/latest) · [downloads: 41 / 542](https://github.com/jmylchreest/awob/releases) · [issues: 0](https://github.com/jmylchreest/awob/issues) · [PRs: 3](https://github.com/jmylchreest/awob/pulls)</sub>
 
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.53`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 53 / 1.8k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 2](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.53`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 62 / 1.8k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -26,17 +26,17 @@
 ### Notable Projects
 
 - **[refind-btrfs-snapshots](https://github.com/jmylchreest/refind-btrfs-snapshots)** (★28, Go)<br>
-  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 431 / 2.9k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 1](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 37 / 3k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
 
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
 - **[histui](https://github.com/jmylchreest/histui)** (★24, Go)<br>
-  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 1k / 2.4k](https://github.com/jmylchreest/histui/releases) · [issues: 4](https://github.com/jmylchreest/histui/issues) · [PRs: 11](https://github.com/jmylchreest/histui/pulls)</sub>
+  <sub>[release: `v0.0.14`](https://github.com/jmylchreest/histui/releases/latest) · [downloads: 1.1k / 2.5k](https://github.com/jmylchreest/histui/releases) · [issues: 4](https://github.com/jmylchreest/histui/issues) · [PRs: 10](https://github.com/jmylchreest/histui/pulls)</sub>
 
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 424 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 425 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -51,7 +51,7 @@
   XEmbed → StatusNotifierItem tray bridge for Wayland: shows legacy X11 & Wine/Proton system-tray icons (Battle.net, etc.) in waybar and other SNI hosts on niri, Hyprland and sway.
 
 - **[keylightd](https://github.com/jmylchreest/keylightd)** (★14, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 115 / 2.4k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 5](https://github.com/jmylchreest/keylightd/pulls)</sub>
+  <sub>[release: `v0.2.3`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 20 / 2.5k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 4](https://github.com/jmylchreest/keylightd/pulls)</sub>
 
   A go based daemon to group and manage key lights, provides a client library, a RESTful API, a CLI and a gnome-extension.
 
@@ -61,7 +61,7 @@
   Kagi Search MCP (and Zed extension)
 
 - **[clipferry](https://github.com/jmylchreest/clipferry)** (★5, Rust)<br>
-  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/clipferry/releases/latest) · [downloads: 0 / 27](https://github.com/jmylchreest/clipferry/releases) · [issues: 2](https://github.com/jmylchreest/clipferry/issues) · [PRs: 10](https://github.com/jmylchreest/clipferry/pulls)</sub>
+  <sub>[release: `v0.0.3`](https://github.com/jmylchreest/clipferry/releases/latest) · [downloads: 0 / 27](https://github.com/jmylchreest/clipferry/releases) · [issues: 1](https://github.com/jmylchreest/clipferry/issues) · [PRs: 7](https://github.com/jmylchreest/clipferry/pulls)</sub>
 
   Lazy X11 ⇄ Wayland clipboard bridge for xwayland-satellite setups (niri and friends)
 
@@ -73,23 +73,33 @@
 
 ### Recently Active
 
-- **[gha](https://github.com/jmylchreest/gha)** (Shell)<br>
-  <sub>[release: `v1.0.0`](https://github.com/jmylchreest/gha/releases/latest) · [issues: 0](https://github.com/jmylchreest/gha/issues) · [PRs: 1](https://github.com/jmylchreest/gha/pulls)</sub>
-
-  Reusable GitHub workflows for release engineering and Arch packaging
-
-- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.2`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 44 / 67](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 1](https://github.com/jmylchreest/wayloupe/pulls)</sub>
-
-  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
-
 - **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.6`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 19 / 75](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
+  <sub>[release: `v0.0.7`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 13 / 98](https://github.com/jmylchreest/recursh/releases) · [issues: 5](https://github.com/jmylchreest/recursh/issues) · [PRs: 3](https://github.com/jmylchreest/recursh/pulls)</sub>
 
   Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
 
+- **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
+  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 8](https://github.com/jmylchreest/indicis/issues) · [PRs: 2](https://github.com/jmylchreest/indicis/pulls)</sub>
+
+  Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
+
+- **[homebrew-keylightd](https://github.com/jmylchreest/homebrew-keylightd)** (Ruby)<br>
+  <sub>[issues: 0](https://github.com/jmylchreest/homebrew-keylightd/issues) · [PRs: 0](https://github.com/jmylchreest/homebrew-keylightd/pulls)</sub>
+
+  brew tap for keylightd
+
+- **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
+  <sub>[release: `v0.1.3`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 17 / 90](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+
+  Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
+
+- **[gha](https://github.com/jmylchreest/gha)** (Shell)<br>
+  <sub>[release: `v1.1.0`](https://github.com/jmylchreest/gha/releases/latest) · [issues: 0](https://github.com/jmylchreest/gha/issues) · [PRs: 0](https://github.com/jmylchreest/gha/pulls)</sub>
+
+  Reusable GitHub workflows for release engineering and Arch packaging
+
 - **[gha-aur](https://github.com/jmylchreest/gha-aur)** (Python)<br>
-  <sub>[release: `v1.0.0`](https://github.com/jmylchreest/gha-aur/releases/latest) · [issues: 0](https://github.com/jmylchreest/gha-aur/issues) · [PRs: 0](https://github.com/jmylchreest/gha-aur/pulls)</sub>
+  <sub>[release: `v1.1.0`](https://github.com/jmylchreest/gha-aur/releases/latest) · [issues: 0](https://github.com/jmylchreest/gha-aur/issues) · [PRs: 0](https://github.com/jmylchreest/gha-aur/pulls)</sub>
 
   Prepare and publish Arch User Repository packages in isolated GitHub Actions jobs
 
@@ -97,11 +107,6 @@
   <sub>[issues: 0](https://github.com/jmylchreest/gha-extract-git-version/issues) · [PRs: 0](https://github.com/jmylchreest/gha-extract-git-version/pulls)</sub>
 
   GitHub Action for extracting semantic version info from git tags (gitversion style)
-
-- **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
-  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 0](https://github.com/jmylchreest/indicis/issues) · [PRs: 0](https://github.com/jmylchreest/indicis/pulls)</sub>
-
-  Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
 
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
   <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>

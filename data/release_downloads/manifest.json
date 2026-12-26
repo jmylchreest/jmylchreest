@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-26T15:53:36Z",
+    "last_updated": "2026-12-26T20:26:28Z",
     "total_repos": 28,
     "absent_repos": 0,
-    "total_releases": 725,
-    "total_assets": 31080,
-    "active_assets": 11990,
-    "removed_assets": 19090,
-    "total_downloads": 1269422
+    "total_releases": 736,
+    "total_assets": 31206,
+    "active_assets": 12085,
+    "removed_assets": 19121,
+    "total_downloads": 1270099
   },
   "repos": [
     {
@@ -18,59 +18,59 @@
       "releases": 156,
       "active_assets": 8349,
       "removed_assets": 9633,
-      "total_downloads": 26059,
+      "total_downloads": 26096,
       "latest_release_tag": "v0.4.3",
       "latest_release_published_at": "2026-12-24T12:27:42Z"
     },
     {
       "name": "awob",
       "status": "active",
-      "releases": 12,
-      "active_assets": 121,
+      "releases": 13,
+      "active_assets": 132,
       "removed_assets": 0,
-      "total_downloads": 510,
-      "latest_release_tag": "v0.1.10",
-      "latest_release_published_at": "2026-12-10T20:37:05Z"
+      "total_downloads": 565,
+      "latest_release_tag": "v0.1.11",
+      "latest_release_published_at": "2026-12-26T18:15:16Z"
     },
     {
       "name": "clipferry",
       "status": "active",
-      "releases": 21,
+      "releases": 22,
       "active_assets": 2,
-      "removed_assets": 34,
+      "removed_assets": 36,
       "total_downloads": 41,
       "latest_release_tag": "snapshot",
-      "latest_release_published_at": "2026-12-26T15:00:12Z"
+      "latest_release_published_at": "2026-12-26T20:13:19Z"
     },
     {
       "name": "colophon",
       "status": "active",
-      "releases": 130,
+      "releases": 131,
       "active_assets": 348,
-      "removed_assets": 432,
-      "total_downloads": 2731,
-      "latest_release_tag": "v0.0.54-dev.3",
-      "latest_release_published_at": "2026-12-26T15:04:04Z"
+      "removed_assets": 438,
+      "total_downloads": 2795,
+      "latest_release_tag": "v0.0.54-dev.4",
+      "latest_release_published_at": "2026-12-26T16:53:45Z"
     },
     {
       "name": "gha",
       "status": "active",
-      "releases": 1,
+      "releases": 2,
       "active_assets": 0,
       "removed_assets": 0,
       "total_downloads": 0,
-      "latest_release_tag": "v1.0.0",
-      "latest_release_published_at": "2026-12-26T14:52:39Z"
+      "latest_release_tag": "v1.1.0",
+      "latest_release_published_at": "2026-12-26T16:41:18Z"
     },
     {
       "name": "gha-aur",
       "status": "active",
-      "releases": 1,
+      "releases": 2,
       "active_assets": 0,
       "removed_assets": 0,
       "total_downloads": 0,
-      "latest_release_tag": "v1.0.0",
-      "latest_release_published_at": "2026-12-26T14:52:32Z"
+      "latest_release_tag": "v1.1.0",
+      "latest_release_published_at": "2026-12-26T16:35:42Z"
     },
     {
       "name": "go-decluttarr",
@@ -88,7 +88,7 @@
       "releases": 36,
       "active_assets": 192,
       "removed_assets": 159,
-      "total_downloads": 2478,
+      "total_downloads": 2576,
       "latest_release_tag": "v0.0.15-dev.42",
       "latest_release_published_at": "2026-12-06T14:05:34Z"
     },
@@ -125,12 +125,12 @@
     {
       "name": "keylightd",
       "status": "active",
-      "releases": 62,
-      "active_assets": 580,
+      "releases": 63,
+      "active_assets": 600,
       "removed_assets": 198,
-      "total_downloads": 3504,
-      "latest_release_tag": "v0.2.3-dev.3",
-      "latest_release_published_at": "2026-11-29T14:19:29Z"
+      "total_downloads": 3680,
+      "latest_release_tag": "v0.2.3",
+      "latest_release_published_at": "2026-12-26T18:11:30Z"
     },
     {
       "name": "lobslaw",
@@ -165,22 +165,22 @@
     {
       "name": "recursh",
       "status": "active",
-      "releases": 6,
-      "active_assets": 42,
+      "releases": 7,
+      "active_assets": 50,
       "removed_assets": 0,
-      "total_downloads": 106,
-      "latest_release_tag": "v0.0.6",
-      "latest_release_published_at": "2026-12-25T23:46:25Z"
+      "total_downloads": 137,
+      "latest_release_tag": "v0.0.7",
+      "latest_release_published_at": "2026-12-26T18:46:03Z"
     },
     {
       "name": "refind-btrfs-snapshots",
       "status": "active",
-      "releases": 36,
-      "active_assets": 174,
-      "removed_assets": 294,
-      "total_downloads": 2970,
-      "latest_release_tag": "v0.2.2-dev.1",
-      "latest_release_published_at": "2026-12-26T15:05:57Z"
+      "releases": 38,
+      "active_assets": 198,
+      "removed_assets": 317,
+      "total_downloads": 3041,
+      "latest_release_tag": "v0.2.2",
+      "latest_release_published_at": "2026-12-26T17:33:54Z"
     },
     {
       "name": "refyne",
@@ -225,12 +225,12 @@
     {
       "name": "rosec",
       "status": "active",
-      "releases": 99,
-      "active_assets": 363,
+      "releases": 100,
+      "active_assets": 388,
       "removed_assets": 581,
-      "total_downloads": 2972,
-      "latest_release_tag": "snapshot",
-      "latest_release_published_at": "2026-12-24T13:48:53Z"
+      "total_downloads": 3091,
+      "latest_release_tag": "v0.2.5",
+      "latest_release_published_at": "2026-12-26T19:29:42Z"
     },
     {
       "name": "rurl",
@@ -258,7 +258,7 @@
       "releases": 82,
       "active_assets": 1539,
       "removed_assets": 7681,
-      "total_downloads": 1223875,
+      "total_downloads": 1223876,
       "latest_release_tag": "v0.6.3",
       "latest_release_published_at": "2026-12-25T23:28:00Z"
     },
@@ -285,12 +285,12 @@
     {
       "name": "wayloupe",
       "status": "active",
-      "releases": 3,
-      "active_assets": 6,
+      "releases": 4,
+      "active_assets": 13,
       "removed_assets": 0,
-      "total_downloads": 78,
-      "latest_release_tag": "v0.1.2",
-      "latest_release_published_at": "2026-12-10T13:06:17Z"
+      "total_downloads": 103,
+      "latest_release_tag": "v0.1.3",
+      "latest_release_published_at": "2026-12-26T17:33:58Z"
     }
   ]
 }

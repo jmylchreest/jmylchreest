@@ -3,13 +3,13 @@
     "owner": "jmylchreest",
     "repo": "refind-btrfs-snapshots",
     "schema_version": 3,
-    "last_updated": "2026-12-26T15:53:36Z",
+    "last_updated": "2026-12-26T20:26:28Z",
     "repo_status": "active",
-    "releases": 36,
-    "removed_releases": 18,
-    "active_assets": 174,
-    "removed_assets": 294,
-    "total_downloads": 2970
+    "releases": 38,
+    "removed_releases": 19,
+    "active_assets": 198,
+    "removed_assets": 317,
+    "total_downloads": 3041
   },
   "releases": [
     {
@@ -5534,7 +5534,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-11-13T20:57:30Z",
           "updated_at": "2026-11-13T20:57:31Z",
-          "download_count": 125,
+          "download_count": 128,
           "first_seen": "2026-11-13T22:09:45Z",
           "status": "active"
         },
@@ -5545,7 +5545,7 @@
           "content_type": "application/octet-stream",
           "created_at": "2026-11-13T20:57:31Z",
           "updated_at": "2026-11-13T20:57:31Z",
-          "download_count": 17,
+          "download_count": 20,
           "first_seen": "2026-11-13T22:09:45Z",
           "status": "active"
         },
@@ -5556,7 +5556,7 @@
           "content_type": "text/x-systemd-unit; charset=utf-8",
           "created_at": "2026-11-13T20:57:31Z",
           "updated_at": "2026-11-13T20:57:31Z",
-          "download_count": 119,
+          "download_count": 122,
           "first_seen": "2026-11-13T22:09:45Z",
           "status": "active"
         },
@@ -5567,7 +5567,7 @@
           "content_type": "text/x-dbus-service; charset=utf-8",
           "created_at": "2026-11-13T20:57:31Z",
           "updated_at": "2026-11-13T20:57:31Z",
-          "download_count": 118,
+          "download_count": 121,
           "first_seen": "2026-11-13T22:09:45Z",
           "status": "active"
         },
@@ -5647,7 +5647,8 @@
       "created_at": "2026-12-26T14:59:56Z",
       "prerelease": true,
       "draft": false,
-      "status": "active",
+      "status": "removed",
+      "removed_at": "2026-12-26T20:26:28Z",
       "assets": [
         {
           "id": 947052719,
@@ -5658,7 +5659,8 @@
           "updated_at": "2026-12-26T15:05:49Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052720,
@@ -5669,7 +5671,8 @@
           "updated_at": "2026-12-26T15:05:46Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052725,
@@ -5680,7 +5683,8 @@
           "updated_at": "2026-12-26T15:05:47Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052726,
@@ -5691,7 +5695,8 @@
           "updated_at": "2026-12-26T15:05:46Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052728,
@@ -5702,7 +5707,8 @@
           "updated_at": "2026-12-26T15:05:47Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052770,
@@ -5713,7 +5719,8 @@
           "updated_at": "2026-12-26T15:05:47Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052781,
@@ -5724,7 +5731,8 @@
           "updated_at": "2026-12-26T15:05:47Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052828,
@@ -5735,7 +5743,8 @@
           "updated_at": "2026-12-26T15:05:48Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052840,
@@ -5746,7 +5755,8 @@
           "updated_at": "2026-12-26T15:05:48Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052859,
@@ -5757,7 +5767,8 @@
           "updated_at": "2026-12-26T15:05:49Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947052867,
@@ -5768,7 +5779,8 @@
           "updated_at": "2026-12-26T15:05:49Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053051,
@@ -5779,7 +5791,8 @@
           "updated_at": "2026-12-26T15:05:51Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053190,
@@ -5790,7 +5803,8 @@
           "updated_at": "2026-12-26T15:05:50Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053192,
@@ -5801,7 +5815,8 @@
           "updated_at": "2026-12-26T15:05:50Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053202,
@@ -5812,7 +5827,8 @@
           "updated_at": "2026-12-26T15:05:50Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053235,
@@ -5823,7 +5839,8 @@
           "updated_at": "2026-12-26T15:05:50Z",
           "download_count": 0,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053275,
@@ -5834,7 +5851,8 @@
           "updated_at": "2026-12-26T15:05:50Z",
           "download_count": 0,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053293,
@@ -5845,7 +5863,8 @@
           "updated_at": "2026-12-26T15:05:51Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053295,
@@ -5856,7 +5875,8 @@
           "updated_at": "2026-12-26T15:05:53Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053302,
@@ -5867,7 +5887,8 @@
           "updated_at": "2026-12-26T15:05:56Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053330,
@@ -5878,7 +5899,8 @@
           "updated_at": "2026-12-26T15:05:51Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053354,
@@ -5889,7 +5911,8 @@
           "updated_at": "2026-12-26T15:05:54Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
-          "status": "active"
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
         },
         {
           "id": 947053363,
@@ -5900,6 +5923,548 @@
           "updated_at": "2026-12-26T15:05:52Z",
           "download_count": 1,
           "first_seen": "2026-12-26T15:53:36Z",
+          "status": "removed",
+          "removed_at": "2026-12-26T20:26:28Z"
+        }
+      ]
+    },
+    {
+      "id": 498640471,
+      "tag_name": "v0.2.2-dev.2",
+      "name": "Snapshot 0.2.2-dev.2+8d7c43a",
+      "published_at": "2026-12-26T16:53:16Z",
+      "created_at": "2026-12-26T16:48:01Z",
+      "prerelease": true,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 947540751,
+          "name": "bls-btrfs-snapshots-linux-amd64",
+          "size": 4772000,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:04Z",
+          "updated_at": "2026-12-26T16:53:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540752,
+          "name": "checksums.txt",
+          "size": 2345,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-26T16:53:04Z",
+          "updated_at": "2026-12-26T16:53:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540753,
+          "name": "bls-btrfs-snapshots-linux-arm64",
+          "size": 4587680,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:04Z",
+          "updated_at": "2026-12-26T16:53:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540756,
+          "name": "bls-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_amd64.tar.gz",
+          "size": 2027877,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:04Z",
+          "updated_at": "2026-12-26T16:53:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540758,
+          "name": "bls-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_arm64.tar.gz",
+          "size": 1814243,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:04Z",
+          "updated_at": "2026-12-26T16:53:05Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540813,
+          "name": "kernel-spy-linux-amd64",
+          "size": 3469472,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:05Z",
+          "updated_at": "2026-12-26T16:53:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540835,
+          "name": "kernel-spy-linux-arm64",
+          "size": 3342496,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:05Z",
+          "updated_at": "2026-12-26T16:53:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540842,
+          "name": "kernel-spy_0.2.2-dev.2+8d7c43a_linux_amd64.tar.gz",
+          "size": 1483915,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:05Z",
+          "updated_at": "2026-12-26T16:53:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540854,
+          "name": "peseal-linux-amd64",
+          "size": 8515744,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:06Z",
+          "updated_at": "2026-12-26T16:53:07Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540855,
+          "name": "kernel-spy_0.2.2-dev.2+8d7c43a_linux_arm64.tar.gz",
+          "size": 1334457,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:06Z",
+          "updated_at": "2026-12-26T16:53:06Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540911,
+          "name": "peseal-linux-arm64",
+          "size": 7864480,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:06Z",
+          "updated_at": "2026-12-26T16:53:08Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540916,
+          "name": "peseal_0.2.2-dev.2+8d7c43a_linux_amd64.tar.gz",
+          "size": 3508385,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:06Z",
+          "updated_at": "2026-12-26T16:53:07Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540920,
+          "name": "peseal_0.2.2-dev.2+8d7c43a_linux_arm64.tar.gz",
+          "size": 3139351,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:07Z",
+          "updated_at": "2026-12-26T16:53:07Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540924,
+          "name": "refind-btrfs-snapshots-linux-amd64",
+          "size": 5058720,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:07Z",
+          "updated_at": "2026-12-26T16:53:07Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540937,
+          "name": "refind-btrfs-snapshots-linux-arm64",
+          "size": 4784288,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:07Z",
+          "updated_at": "2026-12-26T16:53:08Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540980,
+          "name": "refind-btrfs-snapshots.path",
+          "size": 631,
+          "content_type": "text/x-systemd-unit; charset=utf-8",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:08Z",
+          "download_count": 0,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540983,
+          "name": "refind-btrfs-snapshots.service",
+          "size": 814,
+          "content_type": "text/x-dbus-service; charset=utf-8",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:08Z",
+          "download_count": 0,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947540987,
+          "name": "refind-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_amd64.tar.gz",
+          "size": 2151199,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:08Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947541006,
+          "name": "refind-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_arm64.tar.gz",
+          "size": 1922870,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:09Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947541011,
+          "name": "uki-btrfs-snapshots-linux-amd64",
+          "size": 4706464,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947541015,
+          "name": "uki-btrfs-snapshots-linux-arm64",
+          "size": 4456608,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T16:53:08Z",
+          "updated_at": "2026-12-26T16:53:16Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947541048,
+          "name": "uki-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_amd64.tar.gz",
+          "size": 2001557,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:09Z",
+          "updated_at": "2026-12-26T16:53:10Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947541049,
+          "name": "uki-btrfs-snapshots_0.2.2-dev.2+8d7c43a_linux_arm64.tar.gz",
+          "size": 1789727,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T16:53:09Z",
+          "updated_at": "2026-12-26T16:53:12Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": 498678262,
+      "tag_name": "v0.2.2",
+      "name": "v0.2.2",
+      "published_at": "2026-12-26T17:33:54Z",
+      "created_at": "2026-12-26T17:29:34Z",
+      "prerelease": false,
+      "draft": false,
+      "status": "active",
+      "assets": [
+        {
+          "id": 947731894,
+          "name": "checksums.txt",
+          "size": 2205,
+          "content_type": "text/plain; charset=utf-8",
+          "created_at": "2026-12-26T17:33:42Z",
+          "updated_at": "2026-12-26T17:33:42Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731895,
+          "name": "bls-btrfs-snapshots_0.2.2_linux_amd64.tar.gz",
+          "size": 2032622,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:42Z",
+          "updated_at": "2026-12-26T17:33:46Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731896,
+          "name": "bls-btrfs-snapshots_0.2.2_linux_arm64.tar.gz",
+          "size": 1818221,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:42Z",
+          "updated_at": "2026-12-26T17:33:43Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731897,
+          "name": "bls-btrfs-snapshots-linux-amd64",
+          "size": 4784288,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:42Z",
+          "updated_at": "2026-12-26T17:33:44Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731899,
+          "name": "bls-btrfs-snapshots-linux-arm64",
+          "size": 4587680,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:42Z",
+          "updated_at": "2026-12-26T17:33:43Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731944,
+          "name": "kernel-spy-linux-amd64",
+          "size": 3469472,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:43Z",
+          "updated_at": "2026-12-26T17:33:43Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731971,
+          "name": "kernel-spy-linux-arm64",
+          "size": 3276960,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:43Z",
+          "updated_at": "2026-12-26T17:33:48Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947731977,
+          "name": "kernel-spy_0.2.2_linux_amd64.tar.gz",
+          "size": 1483844,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:43Z",
+          "updated_at": "2026-12-26T17:33:45Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732025,
+          "name": "kernel-spy_0.2.2_linux_arm64.tar.gz",
+          "size": 1334123,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:44Z",
+          "updated_at": "2026-12-26T17:33:44Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732046,
+          "name": "peseal-linux-amd64",
+          "size": 8519840,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:44Z",
+          "updated_at": "2026-12-26T17:33:45Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732097,
+          "name": "peseal-linux-arm64",
+          "size": 7864480,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:45Z",
+          "updated_at": "2026-12-26T17:33:46Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732131,
+          "name": "peseal_0.2.2_linux_amd64.tar.gz",
+          "size": 3509569,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:45Z",
+          "updated_at": "2026-12-26T17:33:50Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732179,
+          "name": "peseal_0.2.2_linux_arm64.tar.gz",
+          "size": 3140562,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:46Z",
+          "updated_at": "2026-12-26T17:33:46Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732247,
+          "name": "refind-btrfs-snapshots-linux-amd64",
+          "size": 5071008,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:46Z",
+          "updated_at": "2026-12-26T17:33:47Z",
+          "download_count": 5,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732270,
+          "name": "refind-btrfs-snapshots-linux-arm64",
+          "size": 4784288,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:46Z",
+          "updated_at": "2026-12-26T17:33:54Z",
+          "download_count": 3,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732302,
+          "name": "refind-btrfs-snapshots.path",
+          "size": 631,
+          "content_type": "text/x-systemd-unit; charset=utf-8",
+          "created_at": "2026-12-26T17:33:47Z",
+          "updated_at": "2026-12-26T17:33:47Z",
+          "download_count": 5,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732341,
+          "name": "refind-btrfs-snapshots.service",
+          "size": 814,
+          "content_type": "text/x-dbus-service; charset=utf-8",
+          "created_at": "2026-12-26T17:33:47Z",
+          "updated_at": "2026-12-26T17:33:47Z",
+          "download_count": 5,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732374,
+          "name": "refind-btrfs-snapshots_0.2.2_linux_amd64.tar.gz",
+          "size": 2152792,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:47Z",
+          "updated_at": "2026-12-26T17:33:48Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732414,
+          "name": "refind-btrfs-snapshots_0.2.2_linux_arm64.tar.gz",
+          "size": 1926180,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:48Z",
+          "updated_at": "2026-12-26T17:33:48Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732451,
+          "name": "uki-btrfs-snapshots-linux-amd64",
+          "size": 4714656,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:48Z",
+          "updated_at": "2026-12-26T17:33:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732491,
+          "name": "uki-btrfs-snapshots-linux-arm64",
+          "size": 4456608,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:33:49Z",
+          "updated_at": "2026-12-26T17:33:49Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732495,
+          "name": "uki-btrfs-snapshots_0.2.2_linux_amd64.tar.gz",
+          "size": 2006029,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:49Z",
+          "updated_at": "2026-12-26T17:33:52Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947732557,
+          "name": "uki-btrfs-snapshots_0.2.2_linux_arm64.tar.gz",
+          "size": 1793325,
+          "content_type": "application/x-gtar",
+          "created_at": "2026-12-26T17:33:49Z",
+          "updated_at": "2026-12-26T17:33:50Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
+          "status": "active"
+        },
+        {
+          "id": 947736330,
+          "name": "refind-btrfs-snapshots-bin.PKGBUILD",
+          "size": 2409,
+          "content_type": "application/octet-stream",
+          "created_at": "2026-12-26T17:34:45Z",
+          "updated_at": "2026-12-26T17:34:45Z",
+          "download_count": 1,
+          "first_seen": "2026-12-26T20:26:28Z",
           "status": "active"
         }
       ]
