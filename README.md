@@ -8,7 +8,7 @@
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode, Codex and Antigravity.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★58, Rust)<br>
-  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 111 / 2.8k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.4`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 113 / 2.8k](https://github.com/jmylchreest/rosec/releases) · [issues: 6](https://github.com/jmylchreest/rosec/issues) · [PRs: 8](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -26,7 +26,7 @@
 ### Notable Projects
 
 - **[refind-btrfs-snapshots](https://github.com/jmylchreest/refind-btrfs-snapshots)** (★28, Go)<br>
-  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 379 / 2.8k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
+  <sub>[release: `v0.2.1`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 385 / 2.9k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
 
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 218 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 320 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -73,13 +73,18 @@
 
 ### Recently Active
 
+- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 50](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 12](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+
+  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
+
 - **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
   <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 11](https://github.com/jmylchreest/indicis/issues) · [PRs: 7](https://github.com/jmylchreest/indicis/pulls)</sub>
 
   Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
 
 - **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.6`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 3 / 56](https://github.com/jmylchreest/recursh/releases) · [issues: 4](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
+  <sub>[release: `v0.0.6`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 3 / 56](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
 
   Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
 
@@ -87,11 +92,6 @@
   <sub>[issues: 0](https://github.com/jmylchreest/tinct-plugins/issues) · [PRs: 0](https://github.com/jmylchreest/tinct-plugins/pulls)</sub>
 
   Main plugin repository for tinct
-
-- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 301 / 301](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
-
-  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
 - **[indicis-go](https://github.com/jmylchreest/indicis-go)** (Go)<br>
   <sub>[issues: 0](https://github.com/jmylchreest/indicis-go/issues) · [PRs: 0](https://github.com/jmylchreest/indicis-go/pulls)</sub>
