@@ -2,14 +2,14 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-26T09:02:20Z",
-    "total_repos": 26,
+    "last_updated": "2026-12-26T15:53:36Z",
+    "total_repos": 28,
     "absent_repos": 0,
-    "total_releases": 720,
-    "total_assets": 31049,
+    "total_releases": 725,
+    "total_assets": 31080,
     "active_assets": 11990,
-    "removed_assets": 19059,
-    "total_downloads": 1268138
+    "removed_assets": 19090,
+    "total_downloads": 1269422
   },
   "repos": [
     {
@@ -18,7 +18,7 @@
       "releases": 156,
       "active_assets": 8349,
       "removed_assets": 9633,
-      "total_downloads": 25958,
+      "total_downloads": 26059,
       "latest_release_tag": "v0.4.3",
       "latest_release_published_at": "2026-12-24T12:27:42Z"
     },
@@ -28,29 +28,49 @@
       "releases": 12,
       "active_assets": 121,
       "removed_assets": 0,
-      "total_downloads": 489,
+      "total_downloads": 510,
       "latest_release_tag": "v0.1.10",
       "latest_release_published_at": "2026-12-10T20:37:05Z"
     },
     {
       "name": "clipferry",
       "status": "active",
-      "releases": 20,
+      "releases": 21,
       "active_assets": 2,
-      "removed_assets": 32,
-      "total_downloads": 39,
+      "removed_assets": 34,
+      "total_downloads": 41,
       "latest_release_tag": "snapshot",
-      "latest_release_published_at": "2026-12-06T10:48:50Z"
+      "latest_release_published_at": "2026-12-26T15:00:12Z"
     },
     {
       "name": "colophon",
       "status": "active",
-      "releases": 129,
+      "releases": 130,
       "active_assets": 348,
-      "removed_assets": 426,
-      "total_downloads": 2625,
-      "latest_release_tag": "v0.0.54-dev.2",
-      "latest_release_published_at": "2026-12-24T13:56:24Z"
+      "removed_assets": 432,
+      "total_downloads": 2731,
+      "latest_release_tag": "v0.0.54-dev.3",
+      "latest_release_published_at": "2026-12-26T15:04:04Z"
+    },
+    {
+      "name": "gha",
+      "status": "active",
+      "releases": 1,
+      "active_assets": 0,
+      "removed_assets": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "v1.0.0",
+      "latest_release_published_at": "2026-12-26T14:52:39Z"
+    },
+    {
+      "name": "gha-aur",
+      "status": "active",
+      "releases": 1,
+      "active_assets": 0,
+      "removed_assets": 0,
+      "total_downloads": 0,
+      "latest_release_tag": "v1.0.0",
+      "latest_release_published_at": "2026-12-26T14:52:32Z"
     },
     {
       "name": "go-decluttarr",
@@ -68,7 +88,7 @@
       "releases": 36,
       "active_assets": 192,
       "removed_assets": 159,
-      "total_downloads": 2388,
+      "total_downloads": 2478,
       "latest_release_tag": "v0.0.15-dev.42",
       "latest_release_published_at": "2026-12-06T14:05:34Z"
     },
@@ -108,7 +128,7 @@
       "releases": 62,
       "active_assets": 580,
       "removed_assets": 198,
-      "total_downloads": 3411,
+      "total_downloads": 3504,
       "latest_release_tag": "v0.2.3-dev.3",
       "latest_release_published_at": "2026-11-29T14:19:29Z"
     },
@@ -148,19 +168,19 @@
       "releases": 6,
       "active_assets": 42,
       "removed_assets": 0,
-      "total_downloads": 87,
+      "total_downloads": 106,
       "latest_release_tag": "v0.0.6",
       "latest_release_published_at": "2026-12-25T23:46:25Z"
     },
     {
       "name": "refind-btrfs-snapshots",
       "status": "active",
-      "releases": 35,
+      "releases": 36,
       "active_assets": 174,
-      "removed_assets": 271,
-      "total_downloads": 2903,
-      "latest_release_tag": "v0.2.1",
-      "latest_release_published_at": "2026-11-13T20:57:33Z"
+      "removed_assets": 294,
+      "total_downloads": 2970,
+      "latest_release_tag": "v0.2.2-dev.1",
+      "latest_release_published_at": "2026-12-26T15:05:57Z"
     },
     {
       "name": "refyne",
@@ -208,7 +228,7 @@
       "releases": 99,
       "active_assets": 363,
       "removed_assets": 581,
-      "total_downloads": 2881,
+      "total_downloads": 2972,
       "latest_release_tag": "snapshot",
       "latest_release_published_at": "2026-12-24T13:48:53Z"
     },
@@ -238,7 +258,7 @@
       "releases": 82,
       "active_assets": 1539,
       "removed_assets": 7681,
-      "total_downloads": 1223199,
+      "total_downloads": 1223875,
       "latest_release_tag": "v0.6.3",
       "latest_release_published_at": "2026-12-25T23:28:00Z"
     },
@@ -268,7 +288,7 @@
       "releases": 3,
       "active_assets": 6,
       "removed_assets": 0,
-      "total_downloads": 60,
+      "total_downloads": 78,
       "latest_release_tag": "v0.1.2",
       "latest_release_published_at": "2026-12-10T13:06:17Z"
     }
