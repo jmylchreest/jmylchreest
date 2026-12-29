@@ -2,25 +2,25 @@
   "_meta": {
     "owner": "jmylchreest",
     "schema_version": 3,
-    "last_updated": "2026-12-29T13:56:22Z",
+    "last_updated": "2026-12-29T21:31:54Z",
     "total_repos": 28,
     "absent_repos": 0,
-    "total_releases": 742,
-    "total_assets": 31267,
-    "active_assets": 12104,
-    "removed_assets": 19163,
-    "total_downloads": 1276892
+    "total_releases": 746,
+    "total_assets": 31476,
+    "active_assets": 12307,
+    "removed_assets": 19169,
+    "total_downloads": 1278221
   },
   "repos": [
     {
       "name": "aide",
       "status": "active",
-      "releases": 156,
-      "active_assets": 8349,
+      "releases": 157,
+      "active_assets": 8519,
       "removed_assets": 9633,
-      "total_downloads": 26351,
-      "latest_release_tag": "v0.4.3",
-      "latest_release_published_at": "2026-12-24T12:27:42Z"
+      "total_downloads": 26797,
+      "latest_release_tag": "v0.4.4",
+      "latest_release_published_at": "2026-12-29T17:59:33Z"
     },
     {
       "name": "awob",
@@ -28,7 +28,7 @@
       "releases": 13,
       "active_assets": 132,
       "removed_assets": 0,
-      "total_downloads": 574,
+      "total_downloads": 575,
       "latest_release_tag": "v0.1.11",
       "latest_release_published_at": "2026-12-26T18:15:16Z"
     },
@@ -45,12 +45,12 @@
     {
       "name": "colophon",
       "status": "active",
-      "releases": 132,
-      "active_assets": 348,
-      "removed_assets": 444,
-      "total_downloads": 2992,
-      "latest_release_tag": "v0.0.54-dev.5",
-      "latest_release_published_at": "2026-12-29T13:17:52Z"
+      "releases": 134,
+      "active_assets": 356,
+      "removed_assets": 450,
+      "total_downloads": 3097,
+      "latest_release_tag": "v0.0.54",
+      "latest_release_published_at": "2026-12-29T15:20:13Z"
     },
     {
       "name": "gha",
@@ -118,7 +118,7 @@
       "releases": 10,
       "active_assets": 62,
       "removed_assets": 0,
-      "total_downloads": 3188,
+      "total_downloads": 3190,
       "latest_release_tag": "v0.0.31",
       "latest_release_published_at": "2026-02-09T23:08:18Z"
     },
@@ -178,7 +178,7 @@
       "releases": 38,
       "active_assets": 198,
       "removed_assets": 317,
-      "total_downloads": 3170,
+      "total_downloads": 3181,
       "latest_release_tag": "v0.2.2",
       "latest_release_published_at": "2026-12-26T17:33:54Z"
     },
@@ -225,12 +225,12 @@
     {
       "name": "rosec",
       "status": "active",
-      "releases": 102,
-      "active_assets": 388,
+      "releases": 103,
+      "active_assets": 413,
       "removed_assets": 605,
-      "total_downloads": 3204,
-      "latest_release_tag": "snapshot",
-      "latest_release_published_at": "2026-12-29T13:35:35Z"
+      "total_downloads": 3267,
+      "latest_release_tag": "v0.2.6",
+      "latest_release_published_at": "2026-12-29T18:08:41Z"
     },
     {
       "name": "rurl",
@@ -258,7 +258,7 @@
       "releases": 82,
       "active_assets": 1539,
       "removed_assets": 7681,
-      "total_downloads": 1229756,
+      "total_downloads": 1230457,
       "latest_release_tag": "v0.6.3",
       "latest_release_published_at": "2026-12-25T23:28:00Z"
     },
