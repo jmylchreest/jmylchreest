@@ -3,7 +3,7 @@
 ### Featured
 
 - **[aide](https://github.com/jmylchreest/aide)** (★19, Go)<br>
-  <sub>[release: `v0.4.4`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 20 / 4.7k](https://github.com/jmylchreest/aide/releases) · [issues: 10](https://github.com/jmylchreest/aide/issues) · [PRs: 1](https://github.com/jmylchreest/aide/pulls)</sub>
+  <sub>[release: `v0.4.5`](https://github.com/jmylchreest/aide/releases/latest) · [downloads: 38 / 4.8k](https://github.com/jmylchreest/aide/releases) · [issues: 10](https://github.com/jmylchreest/aide/issues) · [PRs: 1](https://github.com/jmylchreest/aide/pulls)</sub>
 
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode, Codex and Antigravity.
 
@@ -18,7 +18,7 @@
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.54`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 47 / 2k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.54`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 48 / 2k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 1](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 1.2k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.3`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 1.3k / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -73,8 +73,18 @@
 
 ### Recently Active
 
+- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 386 / 386](https://github.com/jmylchreest/lobslaw/releases) · [issues: 49](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 11](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+
+  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
+
+- **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
+  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 17 / 157](https://github.com/jmylchreest/recursh/releases) · [issues: 33](https://github.com/jmylchreest/recursh/issues) · [PRs: 4](https://github.com/jmylchreest/recursh/pulls)</sub>
+
+  Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
+
 - **[indicis](https://github.com/jmylchreest/indicis)** (Rust)<br>
-  <sub>[release: `v0.0.10`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 19](https://github.com/jmylchreest/indicis/issues) · [PRs: 4](https://github.com/jmylchreest/indicis/pulls)</sub>
+  <sub>[release: `v0.3.0`](https://github.com/jmylchreest/indicis/releases/latest) · [downloads: 0 / 4](https://github.com/jmylchreest/indicis/releases) · [issues: 0](https://github.com/jmylchreest/indicis/issues) · [PRs: 0](https://github.com/jmylchreest/indicis/pulls)</sub>
 
   Embedded search for Rust applications and static sites. Publish and query BM25 indexes in Rust or pure Go, search them in JavaScript, or use hybrid search in Rust.
 
@@ -82,16 +92,6 @@
   <sub>[issues: 0](https://github.com/jmylchreest/indicis-go/issues) · [PRs: 0](https://github.com/jmylchreest/indicis-go/pulls)</sub>
 
   Pre-built platform native libraries for github.com/jmylchreest/indicis/go
-
-- **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 386 / 386](https://github.com/jmylchreest/lobslaw/releases) · [issues: 0](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 0](https://github.com/jmylchreest/lobslaw/pulls)</sub>
-
-  an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
-
-- **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.9`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 24 / 136](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
-
-  Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
 
 - **[gha](https://github.com/jmylchreest/gha)** (Shell)<br>
   <sub>[release: `v1.1.0`](https://github.com/jmylchreest/gha/releases/latest) · [issues: 0](https://github.com/jmylchreest/gha/issues) · [PRs: 0](https://github.com/jmylchreest/gha/pulls)</sub>
