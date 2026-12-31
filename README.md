@@ -8,7 +8,7 @@
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode, Codex and Antigravity.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★60, Rust)<br>
-  <sub>[release: `v0.2.6`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 83 / 3.2k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.6`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 87 / 3.2k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -26,7 +26,7 @@
 ### Notable Projects
 
 - **[refind-btrfs-snapshots](https://github.com/jmylchreest/refind-btrfs-snapshots)** (★28, Go)<br>
-  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 202 / 3.2k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
+  <sub>[release: `v0.2.2`](https://github.com/jmylchreest/refind-btrfs-snapshots/releases/latest) · [downloads: 206 / 3.2k](https://github.com/jmylchreest/refind-btrfs-snapshots/releases) · [issues: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/issues) · [PRs: 0](https://github.com/jmylchreest/refind-btrfs-snapshots/pulls)</sub>
 
   Inspired by refind-btrfs, this version is a single static binary that supports accurate auto-detection of boot options and extends some features that were missing from other similar tools.
 
@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.4`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 366 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.4`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 468 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -74,7 +74,7 @@
 ### Recently Active
 
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 407 / 407](https://github.com/jmylchreest/lobslaw/releases) · [issues: 54](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 15](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 407 / 407](https://github.com/jmylchreest/lobslaw/releases) · [issues: 54](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 12](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
@@ -94,7 +94,7 @@
   Pre-built platform native libraries for github.com/jmylchreest/indicis/go
 
 - **[recursh](https://github.com/jmylchreest/recursh)** (Rust)<br>
-  <sub>[release: `v0.0.11`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 24 / 185](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
+  <sub>[release: `v0.0.11`](https://github.com/jmylchreest/recursh/releases/latest) · [downloads: 24 / 187](https://github.com/jmylchreest/recursh/releases) · [issues: 0](https://github.com/jmylchreest/recursh/issues) · [PRs: 0](https://github.com/jmylchreest/recursh/pulls)</sub>
 
   Search encrypted shell history with Ctrl-R across Zsh, Bash and Fish. Pair devices to share history on your own terms.
 
@@ -119,7 +119,7 @@
   brew tap for keylightd
 
 - **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.3`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 18 / 91](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+  <sub>[release: `v0.1.3`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 20 / 93](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
 
   Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
