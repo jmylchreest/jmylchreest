@@ -8,7 +8,7 @@
   Multi-agent orchestration, persistent memory, and intelligent workflows for AI coding assistants. Supports Claude Code, OpenCode, Codex and Antigravity.
 
 - **[rosec](https://github.com/jmylchreest/rosec)** (★60, Rust)<br>
-  <sub>[release: `v0.2.6`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 95 / 3.2k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
+  <sub>[release: `v0.2.6`](https://github.com/jmylchreest/rosec/releases/latest) · [downloads: 97 / 3.2k](https://github.com/jmylchreest/rosec/releases) · [issues: 9](https://github.com/jmylchreest/rosec/issues) · [PRs: 4](https://github.com/jmylchreest/rosec/pulls)</sub>
 
   Linux secrets daemon with Secret Service, SSH agent, TOTP, and passkeys. Providers: local vaults, Bitwarden, Proton Pass, KeePassXC, and GNOME Keyring.
 
@@ -18,7 +18,7 @@
   Another Wayland Overlay Bar — drop-in replacement for wob with richer theming, typed IPC, and an event-source listener ecosystem.
 
 - **[colophon](https://github.com/jmylchreest/colophon)** (★1, Go)<br>
-  <sub>[release: `v0.0.56`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 53 / 2.2k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 0](https://github.com/jmylchreest/colophon/pulls)</sub>
+  <sub>[release: `v0.0.56`](https://github.com/jmylchreest/colophon/releases/latest) · [downloads: 54 / 2.2k](https://github.com/jmylchreest/colophon/releases) · [issues: 1](https://github.com/jmylchreest/colophon/issues) · [PRs: 0](https://github.com/jmylchreest/colophon/pulls)</sub>
 
   A static site generator for bloggers — a simple CLI, your words on any host, federated with feeds + IndieWeb. Write it once, own it forever.
 
@@ -36,7 +36,7 @@
   A highly themeable GTK4 notification daemon for Wayland with persistent history, TUI browser, and CLI tools
 
 - **[tinct](https://github.com/jmylchreest/tinct)** (★21, Go)<br>
-  <sub>[release: `v0.6.4`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 670 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 0](https://github.com/jmylchreest/tinct/pulls)</sub>
+  <sub>[release: `v0.6.5`](https://github.com/jmylchreest/tinct/releases/latest) · [downloads: 331 / 1.2M](https://github.com/jmylchreest/tinct/releases) · [issues: 0](https://github.com/jmylchreest/tinct/issues) · [PRs: 1](https://github.com/jmylchreest/tinct/pulls)</sub>
 
   A plugin based theme/templating tool inspired by PyWal and Matugen, with multiple input mechanisms.
 
@@ -51,7 +51,7 @@
   XEmbed → StatusNotifierItem tray bridge for Wayland: shows legacy X11 & Wine/Proton system-tray icons (Battle.net, etc.) in waybar and other SNI hosts on niri, Hyprland and sway.
 
 - **[keylightd](https://github.com/jmylchreest/keylightd)** (★14, Go)<br>
-  <sub>[release: `v0.2.3`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 49 / 2.6k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 7](https://github.com/jmylchreest/keylightd/pulls)</sub>
+  <sub>[release: `v0.2.3`](https://github.com/jmylchreest/keylightd/releases/latest) · [downloads: 50 / 2.6k](https://github.com/jmylchreest/keylightd/releases) · [issues: 2](https://github.com/jmylchreest/keylightd/issues) · [PRs: 7](https://github.com/jmylchreest/keylightd/pulls)</sub>
 
   A go based daemon to group and manage key lights, provides a client library, a RESTful API, a CLI and a gnome-extension.
 
@@ -74,7 +74,7 @@
 ### Recently Active
 
 - **[lobslaw](https://github.com/jmylchreest/lobslaw)** (★1, Go)<br>
-  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 407 / 407](https://github.com/jmylchreest/lobslaw/releases) · [issues: 58](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 12](https://github.com/jmylchreest/lobslaw/pulls)</sub>
+  <sub>[release: `models-all-MiniLM-L6-v2`](https://github.com/jmylchreest/lobslaw/releases/latest) · [downloads: 423 / 423](https://github.com/jmylchreest/lobslaw/releases) · [issues: 59](https://github.com/jmylchreest/lobslaw/issues) · [PRs: 12](https://github.com/jmylchreest/lobslaw/pulls)</sub>
 
   an aide experiment (and hopefully a very functional, secure, and useful AI assistant!)
 
@@ -119,7 +119,7 @@
   brew tap for keylightd
 
 - **[wayloupe](https://github.com/jmylchreest/wayloupe)** (Rust)<br>
-  <sub>[release: `v0.1.3`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 20 / 93](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
+  <sub>[release: `v0.1.3`](https://github.com/jmylchreest/wayloupe/releases/latest) · [downloads: 21 / 94](https://github.com/jmylchreest/wayloupe/releases) · [issues: 0](https://github.com/jmylchreest/wayloupe/issues) · [PRs: 0](https://github.com/jmylchreest/wayloupe/pulls)</sub>
 
   Wayland screen magnifier for Niri with a pointer-following lens, spotlight, and freeze mode
 
